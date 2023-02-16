@@ -52,3 +52,15 @@ El conjunto de tareas críticas observadas en un prinicpio lo conforman las sigu
     · Documentación
 
     · Gestión de logs
+
+
+### Miembros del equipo
+
+
+Pablo Rodríguez Miñambres CTO -> Arquitectura
+
+Ángel Regueiro Feal CXO -> UI/UX y Accesibilidad
+
+Julio Fernández Fernández CDO -> Redes sociales y arquitectura de comunicaciones
+
+Antón Gendra Rodríguez CEO -> Ciclo de vida y testing
