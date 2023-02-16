@@ -37,21 +37,21 @@ El conjunto de tareas críticas observadas en un prinicpio lo conforman las sigu
   #### Tareas no críticas
 
   
-  En cuanto a las tareas no calificadas como críticas, estas constan de las siguientes tareas:
+En cuanto a las tareas no calificadas como críticas, estas constan de las siguientes tareas:
 
-    · Integración con redes sociales
+  · Integración con redes sociales
 
-    · UI/UX
+  · UI/UX
 
-    · Accesibilidad
+  · Accesibilidad
 
-    · Integración de tecnologías externas secundarias
+  · Integración de tecnologías externas secundarias
 
-    · Mantenimiento de la base de datos
+  · Mantenimiento de la base de datos
 
-    · Documentación
+  · Documentación
 
-    · Gestión de logs
+  · Gestión de logs
 
 
 ### Miembros del equipo
