@@ -8,7 +8,7 @@ Los usuarios que esperamos tener pueden tener cualquier conocimiento de plantas 
 
 A continuación se van a analizar y mostrar cuatro aplicaciones con objetivos similares a Plant Planner, viendo cual es el valor de nuestra aplicación y las razones por las que los potenciales clientes se decantarán por ella.
 
-## Plant Net
+## PlantNet
 
 ## Planter
 
