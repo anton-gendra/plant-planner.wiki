@@ -4,3 +4,10 @@ Plant Planner es una aplicación Android para la gestión de tus plantas de form
 
 ## Autores
 
+* Pablo Rodríguez Miñambres ()
+
+* Ángel Regueiro Feal (a.regueiro.feal@udc.es)
+
+* Julio Fernández Fernández ()
+
+* Antón Gendra Rodríguez ()
