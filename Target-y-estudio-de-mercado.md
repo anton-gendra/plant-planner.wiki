@@ -15,3 +15,8 @@ A continuación se van a analizar y mostrar cuatro aplicaciones con objetivos si
 ## Blossom
 
 ## Plant Parent
+
+Plant Parent ([Play Store](https://play.google.com/store/apps/details?id=com.plantparentai.app&hl=es_PE&gl=US)) es una aplicación que nos ayuda a gestionar el cuidado de nuestras plantas gracias a un inventario donde podremos gestionar las que tenemos, ver información sobre ellas, programar tiempos de riego entre otras muchas opciones. Cuenta con más de 500.000 de descargas y más de 5.000 opiniones, con un 4,6 de media sobre 5.
+
+
+
