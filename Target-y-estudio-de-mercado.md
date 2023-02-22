@@ -13,6 +13,31 @@ A continuación se van a analizar y mostrar cuatro aplicaciones con objetivos si
 ## Planter
 
 ## Blossom
+Blossom ([Play Store](https://play.google.com/store/apps/details?id=com.conceptivapps.blossom)) es una aplicación que nos permite identificar las plantas y establecer recordatorios para su cuidado. También cuenta con funciones para identificar problemas que puedan ocasionarse en su cuidado. Actualmente tiene más de un millón de descargas y 4,6/5 de media entre 61.000 reseñas.
+
+Ranking cuidado             |  Características
+:-------------------------:|:-------------------------:
+![](https://github.com/anton-gendra/plant-planner/blob/main/Capturas/Blossom/bloss_1.png) | ![](https://github.com/anton-gendra/plant-planner/blob/main/Capturas/Blossom/bloss_2.png)
+
+La aplicación cuenta con una amplia gama de recomendaciones sobre el cuidado de las plantas, desde recomendaciones de arriesgo hasta tipo de suelo preferibles para ellas, además de contar con una escala de dificultad sobre el cuidado de cada planta.
+
+Consejos             |  Recordatorios
+:-------------------------:|:-------------------------:
+![](https://github.com/anton-gendra/plant-planner/blob/main/Capturas/Blossom/bloss_3.png) | ![](https://github.com/anton-gendra/plant-planner/blob/main/Capturas/Blossom/bloss_5.png)
+
+Nos permite gestionar recordatorios y manejar de forma fácil la gestión de actividades sobre la planta como riego o fechas para trasplantar o fertilizar.
+
+![](https://github.com/anton-gendra/plant-planner/blob/main/Capturas/Blossom/bloss_4.png)
+
+Todo lo anterior se llevará a cabo gracias a su opción de "Mi jardín", la cual es un inventario que nos permitirá tener todas nuestras plantas en un mismo lugar para gestionar su cuidado.
+
+Enfermedades             |  Identificación
+:-------------------------:|:-------------------------:
+![](https://github.com/anton-gendra/plant-planner/blob/main/Capturas/Blossom/bloss_6.png) | ![](https://github.com/anton-gendra/plant-planner/blob/main/Capturas/Blossom/bloss_7.png)
+
+Por último cabe destacar su funcionalidad de realidad aumentada, con la que podremos identificar plantas e incluso enfermedades o problemas que afecten a su cuidado.
+
+Blossom nos facilita el cuidado y gestión de las plantas pero no cuenta con ningún componente social para que los usuarios interactúen y den consejos a otros usuarios, solo unas guías que deben de ser aprobadas por sus administradores, pero no sabemos si realmente son escritas por los administradores o son vivencias de los usuarios de la propia plataforma. Plant Planner si que dispondrá de esa interacción entre usuarios que podrán compartir las fotos de sus plantas y experiencias o logros con los demás, además la opción de calendario podría ser mucho más dinámica enseñando los días del mes en que llevar a cabo cada tarea de cuidado.
 
 ## Plant Parent
 
