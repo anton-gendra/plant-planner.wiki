@@ -21,6 +21,10 @@ PlantNet es una aplicación que tiene como objetivo la identificación de difere
 
 A continuación, se mostrarán diferentes imágenes que ilustrarán las funcionalidades más releventes de esta aplicación.
 
+
+
+
+
 En primer lugar tenemos
 
 ## Planter
