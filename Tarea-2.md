@@ -50,7 +50,7 @@ Por último, mostraremos los diferentes filtros que se podrán usar para realiza
 
 Filtros             
 :-------------------------:|
-<img src="https://user-images.githubusercontent.com/76788065/221017968-aab382f1-f6bd-4bec-a93d-42244e83e477.jpg"  width="30%" height="30%">
+<img src="https://user-images.githubusercontent.com/76788065/221017968-aab382f1-f6bd-4bec-a93d-42244e83e477.jpg"  width="50%" height="50%">
 
 
 ## Planter
