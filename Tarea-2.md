@@ -133,6 +133,7 @@ Arquitectura
 :-------------------------:
 ![](https://user-images.githubusercontent.com/76788065/221028337-29aeb477-a5c8-4076-acff-62aa0801b5d5.png)
 
-Como se puede observar en la imagen anterior. La aplicación central, que será la interfaz con la que los usuarios interactuarán, se comunicará con una serie de APIs externas. Estas APIs, le ofrecerán distintos servicios a la aplicación
+Como se puede observar en la imagen anterior. La aplicación central, que será la interfaz con la que los usuarios interactuarán, se comunicará con una serie de APIs externas. Estas APIs, le ofrecerán distintos servicios a la aplicación  y, como se ve en la imagen, se pueden clasificar en 2 tipos, las APIs de redes sociales y las APIs que ofrecen distintas funcionalidades añadidas.
+Además, la aplicación se comunicará con un backend propio, lo que nos permitirá, entre otras cosas, mantener una base de datos con las entidades necesarias para el correcto funcionamiento de la aplicación.
 
 
