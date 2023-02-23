@@ -13,13 +13,13 @@ PlantNet es una aplicación que tiene como objetivo la identificación de difere
 
 ## Funcionalidades:
 - Realizar fotos a diferentes plantas, flores, frutos,...
-- Lista de observaciones compartidas por otros usuarios
-- Creacion de grupos de observaciones segun taxon de interes comun o localización geografica
-- Identificacion de planta mediante fotografia
-- Wiki de plantas organizadas por género, familia o especie. Con posible uso de distintos filtros como puede ser nivel de amenza de distintos tipos de plantas, nivel de peligro o extencion.
-- Perfil de un usuario con sus distintas observaciones e identificaciones
+- Lista de observaciones compartidas por otros usuarios.
+- Creación de grupos de observaciones según taxon de interés comñun o localización geográfica.
+- Identificación de plantas mediante fotografía.
+- Wiki de plantas organizadas por género, familia o especie. Con posible uso de distintos filtros como pueden ser el nivel amenaza de distintos tipos de plantas, nivel de peligro o extención.
+- Perfil de un usuario con sus distintas observaciones e identificaciones.
 
-A continuación, se mostrarán diferentes imagenes que ilustrarán las funcionalidades más releventas de esta aplicación.
+A continuación, se mostrarán diferentes imágenes que ilustrarán las funcionalidades más releventes de esta aplicación.
 
 En primer lugar tenemos
 
