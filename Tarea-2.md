@@ -65,7 +65,7 @@ Además, nos permite disponer de una manera ilustrativa de toda la información 
 
 Compartidos             |  Compartidos
 :-------------------------:|:-------------------------:
-![Screenshot_2023-02-17-16-18-07-74_b5a5c5cb02ca09c784c5d88160e2ec24](https://user-images.githubusercontent.com/71879181/220960246-966437f8-4383-4226-a6a1-8ddcfe878b1d.jpg) | ![Screenshot_2023-02-17-16-18-41-43_b5a5c5cb02ca09c784c5d88160e2ec24](https://user-images.githubusercontent.com/71879181/220960728-eb952552-6840-4862-b09b-54066e4a483c.jpg)
+![Screenshot_2023-02-17-16-18-07-74_b5a5c5cb02ca09c784c5d88160e2ec24](https://user-images.githubusercontent.com/71879181/220960246-966437f8-4383-4226-a6a1-8ddcfe878b1d. | ![Screenshot_2023-02-17-16-18-41-43_b5a5c5cb02ca09c784c5d88160e2ec24](https://user-images.githubusercontent.com/71879181/220960728-eb952552-6840-4862-b09b-54066e4a483c.jpg)
 jpg)
 
 
