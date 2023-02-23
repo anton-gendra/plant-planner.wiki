@@ -26,9 +26,12 @@ En primer lugar vemos como funcionaría la aplicación con el proceso de identif
 - Elegiremos si se trata de una planta, flor, etc.
 - La aplicación nos devolverá una serie de tipos de plantas que podrían ser la fotografiada
 
-Foto             |  Resultado
-:-------------------------:|:-------------------------:
-![](https://user-images.githubusercontent.com/76788065/221016939-229695f6-e14a-4110-953c-83b9606a9536.jpg) | ![](https://user-images.githubusercontent.com/76788065/221016955-9dd34d5e-9c23-445a-9611-eeb467393c20.jpg)
+ Foto             |  Foto             |  Resultado
+:-------------------------:|:-------------------------:|:-------------------------:
+![](https://user-images.githubusercontent.com/76788065/221021890-09e54224-2119-4306-8297-4d5e8a75c32d.jpg) | ![](https://user-images.githubusercontent.com/76788065/221016939-229695f6-e14a-4110-953c-83b9606a9536.jpg) | ![](https://user-images.githubusercontent.com/76788065/221016955-9dd34d5e-9c23-445a-9611-eeb467393c20.jpg)
+
+
+
 
 
 En las siguientes imagenes, se puede apreciar una lista de observaciones compartidas por otros usuarios.
