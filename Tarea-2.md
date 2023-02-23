@@ -50,7 +50,8 @@ Por último, mostraremos los diferentes filtros que se podrán usar para realiza
 
 Filtros             
 :-------------------------:|
-<img src="https://user-images.githubusercontent.com/76788065/221017968-aab382f1-f6bd-4bec-a93d-42244e83e477.jpg"  width="30%" height="10%">
+![](https://user-images.githubusercontent.com/76788065/221017968-aab382f1-f6bd-4bec-a93d-42244e83e477.jpg) 
+
 
 
 ## Planter
@@ -125,14 +126,12 @@ Plant Parent hace que el cuidado y gestión de nuestras plantas sea más sencill
 
 # Arquitectura de comunicaciones
 
-En la imagen siguiente podemos ver un diagrama con la arquitectura de nuestra aplicación. En primer lugar, tenemos un Backend propio con su Base de Datos para almacenar y gestionar las distintas cuentas de usuarios y sus inventarios de plantas. Por otro lado, disponemos de APIs externas, unas dedicadas a redes sociales para compartir el crecimiento de nuestras páginas y diversos logros, y otras para funcionalidades de la aplicación como la identificación de plantas o plagas y la API de Google Maps para todo lo relacionado con la ubicación. En etapas más avanzadas del desarrollo se especificarán las tecnologías utilizadas en el Backend y las APIs que se utilizarán, pudiendo cambiar las RRSS puestas de ejemplo.
+En la imagen siguiente podemos ver un diagrama con la arquitectura de nuestra aplicación. En primer lugar, tenemos un Backend propio con su Base de Datos para almacenar y gestionar las distintas cuentas de usuarios y sus inventarios de plantas, así como cualquier otra entidad necesaria para el funcionamiento de la aplicación. Por otro lado, disponemos de APIs externas que se pueden dividir en 2 tipos, uno que engloba APIs dedicadas a redes sociales para compartir el crecimiento de nuestras páginas y diversos logros, y otro para funcionalidades de la aplicación como la identificación de plantas o plagas y la API de Google Maps para todo lo relacionado con la ubicación. En etapas más avanzadas del desarrollo se especificarán las tecnologías utilizadas en el Backend y las APIs que se utilizarán, pudiendo cambiar las RRSS puestas de ejemplo.
 
 
 Arquitectura
 :-------------------------:
 ![](https://user-images.githubusercontent.com/76788065/221028337-29aeb477-a5c8-4076-acff-62aa0801b5d5.png)
 
-Como se puede observar en la imagen anterior. La aplicación central, que será la interfaz con la que los usuarios interactuarán, se comunicará con una serie de APIs externas. Estas APIs, le ofrecerán distintos servicios a la aplicación  y, como se ve en la imagen, se pueden clasificar en 2 tipos, las APIs de redes sociales y las APIs que ofrecen distintas funcionalidades añadidas.
-Además, la aplicación se comunicará con un backend propio, lo que nos permitirá, entre otras cosas, mantener una base de datos con las entidades necesarias para el correcto funcionamiento de la aplicación.
 
 
