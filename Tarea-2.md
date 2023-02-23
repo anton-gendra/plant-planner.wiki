@@ -70,7 +70,7 @@ Información de la planta             |  Información de la planta
 
 Por otro lado, se puede observar el calendario con las principales temporadas por las que pasa cada una de las plantas que se encuentren registradas en el huerto del usuario.
 
-Selección de jardín             
+Calendarios de las plantas que conforman el jardín             
 :-------------------------:|
 ![Screenshot_2023-02-17-16-18-34-05_b5a5c5cb02ca09c784c5d88160e2ec24](https://user-images.githubusercontent.com/71879181/220960554-d71fca45-028f-48d5-984a-33eccd7b96ce.jpg)
 
