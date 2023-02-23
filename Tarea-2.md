@@ -25,24 +25,34 @@ En primer lugar vemos como funcionaría la aplicación con el proceso de identif
 - Primero sacaramos la foto
 - Elegiremos si se trata de una planta, flor, etc.
 - La aplicación nos devolverá una serie de tipos de plantas que podrían ser la fotografiada
-![Screenshot_2023-02-17-16-20-11-470_org plantnet](https://user-images.githubusercontent.com/76788065/221016914-0197609f-7226-4d8d-bc79-8b65bab3853a.jpg)
-![Screenshot_2023-02-17-16-22-21-587_org plantnet](https://user-images.githubusercontent.com/76788065/221016939-229695f6-e14a-4110-953c-83b9606a9536.jpg)
-![Screenshot_2023-02-17-16-23-18-535_org plantnet](https://user-images.githubusercontent.com/76788065/221016955-9dd34d5e-9c23-445a-9611-eeb467393c20.jpg)
 
-A continuación, vemos como la aplicación muestra un error de identificación:
-![Screenshot_2023-02-17-16-22-38-373_org plantnet](https://user-images.githubusercontent.com/76788065/221017233-a2a89825-992f-42cd-993c-f47be1e2bdc7.jpg)
+Foto             |  Resultado
+:-------------------------:|:-------------------------:
+![](https://user-images.githubusercontent.com/76788065/221016939-229695f6-e14a-4110-953c-83b9606a9536.jpg) | ![](https://user-images.githubusercontent.com/76788065/221016955-9dd34d5e-9c23-445a-9611-eeb467393c20.jpg)
+
 
 En las siguientes imagenes, se puede apreciar una lista de observaciones compartidas por otros usuarios.
-![Screenshot_2023-02-17-16-21-16-335_org plantnet](https://user-images.githubusercontent.com/76788065/221017509-6d9ba0c7-30a1-45e3-864d-5a7dbbba3aea.jpg)
-![Screenshot_2023-02-17-16-21-05-118_org plantnet](https://user-images.githubusercontent.com/76788065/221017520-176bf18c-936a-4d3d-9828-9312a590890c.jpg)
+
+Compartidos             |  Compartidos
+:-------------------------:|:-------------------------:
+![](https://user-images.githubusercontent.com/76788065/221017509-6d9ba0c7-30a1-45e3-864d-5a7dbbba3aea.jpg) | ![](https://user-images.githubusercontent.com/76788065/221017520-176bf18c-936a-4d3d-9828-9312a590890c.jpg)
 
 En el siguiente punto se muestra la organización que lleva la aplicación de las diferentes plantas y especies que tiene registradas, en forma de wiki:
-![Screenshot_2023-02-17-16-21-33-148_org plantnet](https://user-images.githubusercontent.com/76788065/221017745-a90e940a-eb58-4a40-8d12-3f35117fdb98.jpg)
-![Screenshot_2023-02-17-16-21-22-359_org plantnet](https://user-images.githubusercontent.com/76788065/221017749-e43b83d7-f626-4bdd-91ee-dd26fd059b35.jpg)
-![Screenshot_2023-02-17-16-21-34-783_org plantnet](https://user-images.githubusercontent.com/76788065/221017753-5cdcddb0-9e02-4191-b911-1dd5d20ff1c2.jpg)
+
+Organización             |  Organización    |  Organización
+:-------------------------:|:-------------------------:|:-------------------------:
+![](https://user-images.githubusercontent.com/76788065/221017745-a90e940a-eb58-4a40-8d12-3f35117fdb98.jpg) | ![](https://user-images.githubusercontent.com/76788065/221017749-e43b83d7-f626-4bdd-91ee-dd26fd059b35.jpg) | ![](https://user-images.githubusercontent.com/76788065/221017753-5cdcddb0-9e02-4191-b911-1dd5d20ff1c2.jpg)
+
+![Screenshot_2023-02-17-16-21-33-148_org plantnet]()
+![Screenshot_2023-02-17-16-21-22-359_org plantnet]()
+![Screenshot_2023-02-17-16-21-34-783_org plantnet]()
 
 Por último, mostraremos los diferentes filtros que se podrán usar para realizar distintas búsquedas sobre las especies de plantas registradas:
-![Screenshot_2023-02-17-16-35-04-862_org plantnet](https://user-images.githubusercontent.com/76788065/221017968-aab382f1-f6bd-4bec-a93d-42244e83e477.jpg)
+
+Filtros             
+:-------------------------:|
+![](https://user-images.githubusercontent.com/76788065/221017968-aab382f1-f6bd-4bec-a93d-42244e83e477.jpg) 
+
 
 
 ## Planter
