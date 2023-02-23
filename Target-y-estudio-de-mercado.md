@@ -11,7 +11,7 @@ A continuación se van a analizar y mostrar cuatro aplicaciones con objetivos si
 ## PlantNet
 PlantNet es una aplicación que tiene como objetivo la identificación de diferentes tipos de plantas. Esta aplicación cuenta con diferentes funcionalidades para la ayuda de la identificación y recolección de plantas.
 
-### Funcionalidades:
+## Funcionalidades:
 - Realizar fotos a diferentes plantas, flores, frutos,...
 - Lista de observaciones compartidas por otros usuarios
 - Creacion de grupos de observaciones segun taxon de interes comun o localización geografica
