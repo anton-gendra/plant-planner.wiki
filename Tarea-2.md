@@ -130,6 +130,6 @@ Arquitectura
 :-------------------------:
 ![](https://user-images.githubusercontent.com/76788065/221028337-29aeb477-a5c8-4076-acff-62aa0801b5d5.png)
 
-
+Como se puede observar en la imagen anterior. La aplicación central, que será la interfaz con la que los usuarios interactuarán, se comunicará con una serie de APIs externas. Estas APIs, le ofrecerán distintos servicios a la aplicación
 
 
