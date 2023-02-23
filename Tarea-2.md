@@ -58,7 +58,7 @@ Planter permite al usuario gestionar un jardín o zona de cultivo. La idea es po
 
 Selección de jardín             
 :-------------------------:|
-![Screenshot_2023-02-17-16-20-35-17_9a8827fc0513d18b117b23191b600701](https://user-images.githubusercontent.com/71879181/220959855-dc1a6ebd-20df-4e6e-b41c-86af66f64aef.jpg)
+<img src="https://user-images.githubusercontent.com/71879181/220959855-dc1a6ebd-20df-4e6e-b41c-86af66f64aef.jpg"  width="40%" height="40%">
 
 Además, nos permite disponer de una manera ilustrativa de toda la información relevante de cara al cuidado de la planta en cuestión.
 
@@ -71,7 +71,7 @@ Por otro lado, se puede observar el calendario con las principales temporadas po
 
 Calendarios de las plantas que conforman el jardín             
 :-------------------------:|
-![Screenshot_2023-02-17-16-18-34-05_b5a5c5cb02ca09c784c5d88160e2ec24](https://user-images.githubusercontent.com/71879181/220960554-d71fca45-028f-48d5-984a-33eccd7b96ce.jpg)
+<img src="https://user-images.githubusercontent.com/71879181/220960554-d71fca45-028f-48d5-984a-33eccd7b96ce.jpg"  width="40%" height="40%">
 
 En resumen, es una aplicación muy bien hecha y muy orientada a todo aquel que busque hacer crecer un huerto de una manera más profesional. Por otro lado, pensamos que podemos lograr realizar algo similar pero aumentando aún más la cantidad de funcionalidades, así como permitir otra orientación de la aplicación. Por ejemplo, funcionalidades de plantas orientadas al entretenimiento o de otra índole menos seria a mayores.
 
