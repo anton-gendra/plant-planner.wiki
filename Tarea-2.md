@@ -126,6 +126,9 @@ Plant Parent hace que el cuidado y gestión de nuestras plantas sea más sencill
 
 # Arquitectura de comunicaciones
 
+En la imagen siguiente podemos ver un diagrama con la arquitectura de nuestra aplicación. En primer lugar, tenemos un Backend propio con su Base de Datos para almacenar y gestionar las distintas cuentas de usuarios y sus inventarios de plantas. Por otro lado, disponemos de APIs externas, unas dedicadas a redes sociales para compartir el crecimiento de nuestras páginas y diversos logros, y otras para funcionalidades de la aplicación como la identificación de plantas o plagas y la API de Google Maps para todo lo relacionado con la ubicación. En etapas más avanzadas del desarrollo se especificarán las tecnologías utilizadas en el Backend y las APIs que se utilizarán, pudiendo cambiar las RRSS puestas de ejemplo.
+
+
 Arquitectura
 :-------------------------:
 ![](https://user-images.githubusercontent.com/76788065/221028337-29aeb477-a5c8-4076-acff-62aa0801b5d5.png)
