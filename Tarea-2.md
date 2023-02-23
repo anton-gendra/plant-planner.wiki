@@ -110,3 +110,5 @@ Inventario con nuestra planta             |  Opciones para una planta
 A la hora de añadir la planta se nos preguntará en que zona de la casa la tenemos. Además, te advierte en cuales es recomendado tenerla y en cuales no. Para cada planta podremos añadir distintas opciones de su cuidado, como el tiempo de riego o fertilización. La aplicación incluye muchas más características y opciones, además de una versión premium de pago que incluye guías de cuidado y recordatorios ilimitados de cuidados de nuestras plantas. 
 
 Plant Parent hace que el cuidado y gestión de nuestras plantas sea más sencillo gracias a su inventario y todas sus ayudas. Sin embargo, no tiene ningún tipo de componente social para compartir imágenes de nuestras plantas y sus cuidados en otras RRSS o en la propia App. Esto es un componente diferencial de nuestra App, Plant Planner, que si dispondrá de estas características y los usuarios podrán compartir sus plantas y logros con los demás.
+
+# Arquitectura de comunicaciones
