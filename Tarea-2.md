@@ -9,7 +9,7 @@ Los usuarios que esperamos tener pueden tener cualquier conocimiento de plantas 
 A continuación se van a analizar y mostrar cuatro aplicaciones con objetivos similares a Plant Planner, viendo cual es el valor de nuestra aplicación y las razones por las que los potenciales clientes se decantarán por ella.
 
 ## PlantNet
-PlantNet es una aplicación que tiene como objetivo la identificación de diferentes tipos de plantas. Esta aplicación cuenta con diferentes funcionalidades para la ayuda de la identificación y recolección de plantas.
+PlantNet ([Play Store](https://play.google.com/store/apps/details?id=org.plantnet&hl=es&gl=US&pli=1)) es una aplicación que tiene como objetivo la identificación de diferentes tipos de plantas. Esta aplicación cuenta con diferentes funcionalidades para la ayuda de la identificación y recolección de plantas.
 
 ## Funcionalidades:
 - Realizar fotos a diferentes plantas, flores, frutos,...
