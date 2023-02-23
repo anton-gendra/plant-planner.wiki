@@ -57,17 +57,22 @@ Filtros
 ## Planter
 Planter permite al usuario gestionar un jardín o zona de cultivo. La idea es poder planificar la situación de las plantas a conveniencia mediante un mapa virtual de tal forma de poder tener una especie de vista previa del resultado con antelación.
 
+Selección de jardín             
+:-------------------------:|
 ![Screenshot_2023-02-17-16-20-35-17_9a8827fc0513d18b117b23191b600701](https://user-images.githubusercontent.com/71879181/220959855-dc1a6ebd-20df-4e6e-b41c-86af66f64aef.jpg)
 
 Además, nos permite disponer de una manera ilustrativa de toda la información relevante de cara al cuidado de la planta en cuestión.
 
-![Screenshot_2023-02-17-16-18-07-74_b5a5c5cb02ca09c784c5d88160e2ec24](https://user-images.githubusercontent.com/71879181/220960246-966437f8-4383-4226-a6a1-8ddcfe878b1d.
-![Screenshot_2023-02-17-16-18-41-43_b5a5c5cb02ca09c784c5d88160e2ec24](https://user-images.githubusercontent.com/71879181/220960728-eb952552-6840-4862-b09b-54066e4a483c.jpg)
+Compartidos             |  Compartidos
+:-------------------------:|:-------------------------:
+![Screenshot_2023-02-17-16-18-07-74_b5a5c5cb02ca09c784c5d88160e2ec24](https://user-images.githubusercontent.com/71879181/220960246-966437f8-4383-4226-a6a1-8ddcfe878b1d.jpg) | ![Screenshot_2023-02-17-16-18-41-43_b5a5c5cb02ca09c784c5d88160e2ec24](https://user-images.githubusercontent.com/71879181/220960728-eb952552-6840-4862-b09b-54066e4a483c.jpg)
 jpg)
 
 
 Por otro lado, se puede observar el calendario con las principales temporadas por las que pasa cada una de las plantas que se encuentren registradas en el huerto del usuario.
 
+Selección de jardín             
+:-------------------------:|
 ![Screenshot_2023-02-17-16-18-34-05_b5a5c5cb02ca09c784c5d88160e2ec24](https://user-images.githubusercontent.com/71879181/220960554-d71fca45-028f-48d5-984a-33eccd7b96ce.jpg)
 
 En resumen, es una aplicación muy bien hecha y muy orientada a todo aquel que busque hacer crecer un huerto de una manera más profesional. Por otro lado, pensamos que podemos lograr realizar algo similar pero aumentando aún más la cantidad de funcionalidades, así como permitir otra orientación de la aplicación. Por ejemplo, funcionalidades de plantas orientadas al entretenimiento o de otra índole menos seria a mayores.
