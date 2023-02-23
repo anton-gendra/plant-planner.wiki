@@ -125,3 +125,11 @@ A la hora de añadir la planta se nos preguntará en que zona de la casa la tene
 Plant Parent hace que el cuidado y gestión de nuestras plantas sea más sencillo gracias a su inventario y todas sus ayudas. Sin embargo, no tiene ningún tipo de componente social para compartir imágenes de nuestras plantas y sus cuidados en otras RRSS o en la propia App. Esto es un componente diferencial de nuestra App, Plant Planner, que si dispondrá de estas características y los usuarios podrán compartir sus plantas y logros con los demás.
 
 # Arquitectura de comunicaciones
+
+Arquitectura
+:-------------------------:
+![](https://user-images.githubusercontent.com/76788065/221028337-29aeb477-a5c8-4076-acff-62aa0801b5d5.png)
+
+
+
+
