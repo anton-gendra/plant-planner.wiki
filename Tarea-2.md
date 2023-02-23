@@ -46,10 +46,6 @@ Organización             |  Organización    |  Organización
 :-------------------------:|:-------------------------:|:-------------------------:
 ![](https://user-images.githubusercontent.com/76788065/221017745-a90e940a-eb58-4a40-8d12-3f35117fdb98.jpg) | ![](https://user-images.githubusercontent.com/76788065/221017749-e43b83d7-f626-4bdd-91ee-dd26fd059b35.jpg) | ![](https://user-images.githubusercontent.com/76788065/221017753-5cdcddb0-9e02-4191-b911-1dd5d20ff1c2.jpg)
 
-![Screenshot_2023-02-17-16-21-33-148_org plantnet]()
-![Screenshot_2023-02-17-16-21-22-359_org plantnet]()
-![Screenshot_2023-02-17-16-21-34-783_org plantnet]()
-
 Por último, mostraremos los diferentes filtros que se podrán usar para realizar distintas búsquedas sobre las especies de plantas registradas:
 
 Filtros             
