@@ -16,5 +16,6 @@ A continuación se muestra un vídeo que permite ver todo el flujo del programa 
 
 **TODO: Añadir vídeo**
 
-https://user-images.githubusercontent.com/76788065/222536872-46ca85dd-aa23-4027-b2ef-026902c76017.mov
+
+https://user-images.githubusercontent.com/76788065/222537079-4f049e3f-ec0e-4706-a57a-6d3e9fa9c93a.mov
 
