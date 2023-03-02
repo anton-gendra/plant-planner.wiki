@@ -14,8 +14,6 @@ Una vez abrimos el enlace anterior a Marvel veremos la siguiente pantalla. El us
 
 A continuación se muestra un vídeo que permite ver todo el flujo del programa a modo de demostración, recorriendo todas las ventanas disponibles.
 
-**TODO: Añadir vídeo**
-
 
 https://user-images.githubusercontent.com/76788065/222537079-4f049e3f-ec0e-4706-a57a-6d3e9fa9c93a.mov
 
