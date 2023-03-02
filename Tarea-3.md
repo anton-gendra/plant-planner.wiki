@@ -6,7 +6,7 @@ Para acceder al proyecto y poder ver todas las pantallas y su flujo se debe acce
 
 ## Uso del prototipo
 
-Una vez abramos el enlace anterior a Marvel veremos la siguiente pantalla. El uso es sencillo, si pulsamos en la interfaz se nos marcará en azul las zonas donde podemos hacer click para avanzar en el flujo del programa, como la sección señalada por la flecha verde. Por otro lado, podremos movernos libremente entre las distintas pantallas pulsado en los lateras, en el botón que señala la flecha roja.
+Una vez abrimos el enlace anterior a Marvel veremos la siguiente pantalla. El uso es sencillo, si pulsamos en la interfaz se nos marcará en azul las zonas donde podemos hacer clic para avanzar en el flujo del programa, como la sección señalada por la flecha verde. Por otro lado, podremos movernos libremente entre las distintas pantallas pulsado en los lateras, en el botón que señala la flecha roja.
 
 ![uso_marvel](https://user-images.githubusercontent.com/78569753/222498309-56ac4edc-f69e-45bc-8f14-2fd43453e941.png)
 
