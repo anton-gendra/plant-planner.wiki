@@ -1,5 +1,14 @@
 # Diseño de pantallas con el editor UIs.
 
+## Login:
+![empty_inventory](https://user-images.githubusercontent.com/78569753/224156744-756da3f5-c131-42ef-816c-ef135436eb67.png)
+
+## Register:
+![register](https://user-images.githubusercontent.com/78569753/224156792-f1fcab05-3040-4955-8ec5-7edcbad249a6.png)
+
+## Empty inventory:
+![emptyinventory](https://user-images.githubusercontent.com/78569753/224156820-26c0edfc-798f-488e-90e2-1297f620fe0f.png)
+
 ## Find your plant mockup:
 ![find your plant](https://github.com/anton-gendra/plant-planner/blob/main/Capturas/Mockups%20Android/Find%20your%20plant.png)
 
