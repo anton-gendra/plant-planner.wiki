@@ -1,7 +1,7 @@
 # Diseño de pantallas con el editor UIs.
 
 ## Login:
-![empty_inventory](https://user-images.githubusercontent.com/78569753/224156744-756da3f5-c131-42ef-816c-ef135436eb67.png)
+![login](https://user-images.githubusercontent.com/78569753/224156968-f3c6acec-e2a6-4ceb-82e9-dfabf0245546.png)
 
 ## Register:
 ![register](https://user-images.githubusercontent.com/78569753/224156792-f1fcab05-3040-4955-8ec5-7edcbad249a6.png)
