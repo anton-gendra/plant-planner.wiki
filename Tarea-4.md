@@ -15,6 +15,17 @@
 ## Inventory:
 ![inventory](https://github.com/anton-gendra/plant-planner/blob/main/Capturas/Mockups%20Android/Inventory.png)
 
+## Calendar:
+![calendarView](https://user-images.githubusercontent.com/76788065/224166582-34ffe146-20ef-4a98-9282-408373f07807.png)
+
+## Social:
+![socialView](https://user-images.githubusercontent.com/76788065/224166531-c862dc34-d7ea-48cc-be45-577a780d2189.png)
+
+## Post:
+![postView](https://user-images.githubusercontent.com/76788065/224166392-0cd54352-8bf3-431f-9611-e6d698bb5d33.png)
+
+
+
 ## Map picker:
 ![map picker](https://github.com/anton-gendra/plant-planner/blob/main/Capturas/Mockups%20Android/Map%20picker.png)
 
