@@ -29,5 +29,7 @@ Al no empezar con la implementación del comportamiento, el espacio de la lista 
 ## Settings:
 ![settings](https://user-images.githubusercontent.com/71879181/224127450-e43a57c1-ff56-4cc3-af97-04ee4125efad.png)
 
+Queda pendiente añadir más opciones conforme vayan apareciendo posibilidades
+
 
 
