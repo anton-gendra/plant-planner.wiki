@@ -8,6 +8,7 @@
 
 ## Map picker:
 ![map picker](https://github.com/anton-gendra/plant-planner/blob/main/Capturas/Mockups%20Android/Map%20picker.png)
+
 El mapa aparece en gris al no tener la implementación hecha.
 
 ## Attributes:
