@@ -14,7 +14,7 @@ Contará con el fragment en la parte inferior de la pantalla que fija el menú g
 ### Search plant
 Sus estados son la barra de búsqueda sola sin elementos encontrados o con elementos tras insertar texto en la barra de búsqueda y pulsar enter según los que se hayan encontrado se mostrarán más o menos cards pudiendo hacer scroll entre ellas. Permite al usuario visualizar las plantas que sean coincidentes con la entrada de texto que ha insertado.
 
-Contará con un fragment en la parte inferior de la pantalla que fija el menú general de la aplicación. Será invocada a través del inventario vacío o 
+Contará con un fragment en la parte inferior de la pantalla que fija el menú general de la aplicación. Será invocada a través del inventario vacío o el botón de búsqueda en el inventario. 
 
 
 ### Plant Atributtes
