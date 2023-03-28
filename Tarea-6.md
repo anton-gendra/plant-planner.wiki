@@ -59,6 +59,11 @@ Esta vista tendrá dos botones en la parte superior:
 
 Contará con el fragment en la parte inferior de la pantalla que fija el menú general de la aplicación.
 
+## Post
+
+## Search Friends
+
+
 ## Profile
 
 ## Settings
