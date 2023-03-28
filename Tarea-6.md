@@ -51,6 +51,13 @@ Contará con el fragment en la parte inferior de la pantalla que fija el menú g
 ## Camera
 
 ## Social
+Esta actividad consistirá en una vista donde el usuario podrá ver una lista de las diferentes publicaciones tanto suyas como de otros usuarios en forma de lista. Dentro de esta lista se verá para cada item, el nombre del usuario que publica la publicación, una imagen, número de likes, número de comentarios y los diferentes comentarios.
+
+Esta vista tendrá dos botones en la parte superior:
+- El primero será un botón que dirigirá al usuario hacia la vista de "Search friends".
+- El segundo será un botón que dirigirá al usuario hacia la vista "Post".
+
+Contará con el fragment en la parte inferior de la pantalla que fija el menú general de la aplicación.
 
 ## Profile
 
