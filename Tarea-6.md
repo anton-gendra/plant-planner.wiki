@@ -2,9 +2,25 @@
 
 ## Login
 
+
+
 ### Login
 
+Esta será la actividad principal del programa, con el objetivo de facilitar el inicio de sesión del usuario. Desde aquí podemos rellenar dos campos de texto, Usuario y Contraseña, y pulsar en los siguientes botones:
+
+* Iniciar sesión: pulsando este botón se comprobarán las credenciales de inicio de sesión, se mandarán al back-end y de ser correctas se pasará a la actividad del Inventario, en caso contrario se mostrará el mensaje de error correspondiente.
+
+* Registrarse: nos llevará a la actividad de **Register**
+
+* Iniciar sesión con Google: nos permitiría iniciar sesión con nuestra cuenta de Google.
+
+* Iniciar sesión con Twitter: nos permitiría iniciar sesión con nuestra cuenta de Twitter.
+
+En caso de que la sesión ya se encuentre iniciada, esta actividad dará paso automáticamente a la de Inventario, de forma que el usuario no se percate.
+
 ### Register
+
+Dispondrá de diversas entradas de texto para añadir los datos del usuario. Un botón de "Registrarse" se ocupará de enviar esta información al back-end, y de ser correcta creará la cuenta o en caso contraría mostrará un mensaje de error. En caso de terminar con el registro se volverá a la pantalla de Inicio de sesión.
 
 ## Inventory
 Sus estados son vacío o con items dependiendo de las plantas que haya añadido el usuario a la aplicación. Facilita la visualización de sus plantas al usuario y si el usuario no tiene plantas le da la opción de añadirlas o navegar a otros elementos de la aplicación.
