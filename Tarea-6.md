@@ -22,6 +22,17 @@ En caso de que la sesión ya se encuentre iniciada, esta actividad dará paso au
 
 Dispondrá de diversas entradas de texto para añadir los datos del usuario. Un botón de "Registrarse" se ocupará de enviar esta información al back-end, y de ser correcta creará la cuenta o en caso contraría mostrará un mensaje de error. En caso de terminar con el registro se volverá a la pantalla de Inicio de sesión.
 
+## Main Activity
+
+Inicialmente un proyecto vacío incluye una Actividad inicial llamada **MainActivity**. En nuestro caso fue eliminada y se definió como punto de entrada a la App **LoginActivity**. Sin embargo, vamos a recuperar esta actividad ya que necesitamos una actividad general para la aplicación a la que lleguemos una vez pasamos la fase de Login (que seguirá siendo la entrada a la App). 
+
+![apm_main_explicado](https://user-images.githubusercontent.com/78569753/228571424-eedd3d0a-d933-497a-9a09-cbcc46e881f0.png)
+
+Esta pantalla dispone de una barra de navegación inferior (**BottomNavigationView**) donde encontraremos las 5 funcionalidades fundamentales de nuestra App (Inventario, Calendario, Cámara, Social y Perfil) y la pantalla sobrante será para el **Fragment** correspondiente a cada una de esas actividades. 
+
+En las siguientes secciones se detallarán estos Fragments y las actividades a las que nos llevarán. 
+
+
 ## Inventory
 Sus estados son vacío o con items dependiendo de las plantas que haya añadido el usuario a la aplicación. Facilita la visualización de sus plantas al usuario y si el usuario no tiene plantas le da la opción de añadirlas o navegar a otros elementos de la aplicación.
 
