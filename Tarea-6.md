@@ -57,7 +57,7 @@ La barra de búsqueda se encargará de buscar la localización que se le especif
 
 Esta actividad consistirá en la planificación del regado de los distintos tipos de plantas que el propio usuario tenga en su inventario. Esta pantalla, estará formada basicamente por un fragment específico que será el calendario donde el usuario podrá marcar sus días para los distintos regados de plantas. Estas marcaciones en el calendario se tratarán como eventos y se crearán en el backend una vez creados en esta pantalla.
 
-Una vez el usuario selecciones un día en el calendario, se le aparecerá una ventana sobre el calendario que permitirá al usuario poner la hora del día, un texto y una de sus plantas guardadas en su inventario.
+Una vez el usuario seleccione un día en el calendario, se le aparecerá una ventana sobre el calendario que permitirá al usuario poner la hora del día, un texto y una de sus plantas guardadas en su inventario.
 
 Contará con el fragment en la parte inferior de la pantalla que fija el menú general de la aplicación.
 ## Camera
