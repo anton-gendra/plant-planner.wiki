@@ -80,6 +80,7 @@ Por último, el usuario dispondrá de un botón "Publish" para llevar a cabo la 
 Finalmente, esta pantalla contará con un segundo fragment en la parte inferior de la pantalla que fija el menú general de la aplicación.
 ## Search Friends
 Esta vista permite al usuario realizar búsquedas sobre otros perfiles, con el fin de acceder a los datos públicos del otro usuario como seguirlos para poder recibir una actualización constante de sus publicaciones.
+En principio no es necesario que se trate de un fragmento pero durante el desarrollo podría surgir la necesidad de que sí lo fuese.
 
 ## Profile
 Típica vista de perfil de una aplicación. Permite visualizar ciertos los datos del usuario y cambiar algún elemento que resulte pertinente.
