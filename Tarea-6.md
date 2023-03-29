@@ -79,8 +79,12 @@ Por último, el usuario dispondrá de un botón "Publish" para llevar a cabo la 
 
 Finalmente, esta pantalla contará con un segundo fragment en la parte inferior de la pantalla que fija el menú general de la aplicación.
 ## Search Friends
-
+Esta vista permite al usuario realizar búsquedas sobre otros perfiles, con el fin de acceder a los datos públicos del otro usuario como seguirlos para poder recibir una actualización constante de sus publicaciones.
 
 ## Profile
+Típica vista de perfil de una aplicación. Permite visualizar ciertos los datos del usuario y cambiar algún elemento que resulte pertinente.
+Se tratará de un fragmento dado que se accede a través de un menú que se ramifica en varias vistas que deben ser fragmentos. En este caso, esta pantalla es una de esas vistas.
 
 ## Settings
+Pantalla de configuración. Por ahora se ha planteado la opción de cambiar de paleta de colores. No obstante, en el futuro podrá contener otros elementos que se vayan considerando adecuados.
+Esta pantalla en su completo será implementada como un fragment dado que es una vista que se deriva de un menú que usa fragments para cambiar la vista a renderizar.
