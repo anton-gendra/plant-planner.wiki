@@ -31,6 +31,7 @@ Inicialmente un proyecto vacío incluye una Actividad inicial llamada **MainActi
 Esta pantalla dispone de una barra de navegación inferior (**BottomNavigationView**) donde encontraremos las 5 funcionalidades fundamentales de nuestra App (Inventario, Calendario, Cámara, Social y Perfil) y la pantalla sobrante será para el **Fragment** correspondiente a cada una de esas actividades. 
 
 En las siguientes secciones se detallarán estos Fragments y las actividades a las que nos llevarán. 
+
 En las siguientes secciones se detallará las distintas actividades de la aplicación, y los fragments necesarios para cada una de ellas.
 
 ## Inventory
