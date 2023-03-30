@@ -6,10 +6,6 @@ En principio en este proyecto no se contempla que se vaya a necesitar liberar re
 
 
 
-## Login
-
-
-
 ### Login
 
 Esta será la actividad principal del programa, con el objetivo de facilitar el inicio de sesión del usuario. Desde aquí podemos rellenar dos campos de texto, Usuario y Contraseña, y pulsar en los siguientes botones:
