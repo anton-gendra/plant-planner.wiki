@@ -1,5 +1,11 @@
 # Estructuración en componentes y fragments
 
+## Estados
+
+En principio en este proyecto no se contempla que se vaya a necesitar liberar recursos, guardar datos de la pantalla para posteriormente poder recrearla más rápido o procedimientos similares. Por eso, como es común en aplicaciones Android, en las pantallas se añadirá comportamiento principalmente al método `onCreate` con el fin de realizar las inicializaciones y configuraciones pertinentes. Esta será una cualidad compartida entre los distintos componentes.
+
+
+
 ## Login
 
 
