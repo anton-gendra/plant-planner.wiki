@@ -84,7 +84,7 @@ Esta vista permite al usuario realizar búsquedas sobre otros perfiles, con el f
 En principio no es necesario que se trate de un fragmento pero durante el desarrollo podría surgir la necesidad de que sí lo fuese.
 
 ## Profile
-Típica vista de perfil de una aplicación. Permite visualizar ciertos los datos del usuario y cambiar algún elemento que resulte pertinente.
+Típica vista de perfil de una aplicación. Permite visualizar los datos del usuario y cambiar algún elemento que resulte pertinente.
 Se tratará de un fragmento dado que se accede a través de un menú que se ramifica en varias vistas que deben ser fragmentos. En este caso, esta pantalla es una de esas vistas.
 
 ## Settings
