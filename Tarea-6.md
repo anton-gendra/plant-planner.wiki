@@ -35,7 +35,7 @@ Esta pantalla dispone de una barra de navegación inferior (**BottomNavigationVi
 En las siguientes secciones se detallarán las distintas actividades y fragments de la aplicación. 
 
 ## Inventory
-Este fragment tendrá dos estados, vacío o con items dependiendo de las plantas que haya añadido el usuario a la aplicación. Facilita la visualización de sus plantas al usuario y si el usuario no tiene plantas le da la opción de añadirlas o navegar a otros elementos de la aplicación.
+Este fragment tendrá dos estados, vacío o con items dependiendo de las plantas que haya añadido el usuario a la aplicación. Facilitará la visualización de sus plantas al propio usuario, y si dicho usuario no tiene plantas, le dará la opción de añadirlas o navegar a otros elementos de la aplicación.
 
 
 ### Search plant
