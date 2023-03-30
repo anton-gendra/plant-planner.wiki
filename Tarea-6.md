@@ -76,8 +76,7 @@ Esta vista tendrá dos botones en la parte superior:
 Contará con el fragment en la parte inferior de la pantalla que fija el menú general de la aplicación.
 
 ## Post
-Esta actividad, estará compuesta de 2 fragments.
-El primero, donde se llevará acabo la creación de un nuevo post para luego visualizarlo en la vista anterior, "Social". 
+Esta actividad, será donde se llevará acabo la creación de un nuevo post para luego visualizarlo en la vista anterior, "Social". 
 El usuario podrá asignar una imagen, un título, añadir una localización y música específicos.
 
 Por último, el usuario dispondrá de un botón "Publish" para llevar a cabo la publicación del nuevo post. Que además, redirijirá al usuario hacia la vista "Social".
