@@ -39,18 +39,12 @@ Esta pantalla dispone de una barra de navegación inferior (**BottomNavigationVi
 En las siguientes secciones se detallarán las distintas actividades y fragments de la aplicación. 
 
 ## Inventory
-Sus estados son vacío o con items dependiendo de las plantas que haya añadido el usuario a la aplicación. Facilita la visualización de sus plantas al usuario y si el usuario no tiene plantas le da la opción de añadirlas o navegar a otros elementos de la aplicación.
+Este fragment tendrá dos estados, vacío o con items dependiendo de las plantas que haya añadido el usuario a la aplicación. Facilita la visualización de sus plantas al usuario y si el usuario no tiene plantas le da la opción de añadirlas o navegar a otros elementos de la aplicación.
 
-Esta activity contará con dos fragments:
-
-- El primero, formará esa lista de items o plantas que el usuario podrá visualizar.
-
-- El segundo, será el fragment en la parte inferior de la pantalla que fija el menú general de la aplicación. Será invocada a través del fragment, tras el usuario loguearse o si el usuario pulsa el botón de añadir una planta tras buscarla.
 
 ### Search plant
 Sus estados son la barra de búsqueda sola sin elementos encontrados o con elementos tras insertar texto en la barra de búsqueda y pulsar enter según los que se hayan encontrado se mostrarán más o menos cards pudiendo hacer scroll entre ellas. Permite al usuario visualizar las plantas que sean coincidentes con la entrada de texto que ha insertado.
 
-Contará con un fragment en la parte inferior de la pantalla que fija el menú general de la aplicación. Será invocada a través del inventario vacío o el botón de búsqueda en el inventario. 
 
 
 ### Plant Atributtes
@@ -63,17 +57,16 @@ La barra de búsqueda se encargará de buscar la localización que se le especif
 
 ## Calendar
 
-Esta actividad consistirá en la planificación del regado de los distintos tipos de plantas que el propio usuario tenga en su inventario. Esta pantalla, estará formada basicamente por un fragment específico que será el calendario donde el usuario podrá marcar sus días para los distintos regados de plantas. Estas marcaciones en el calendario se tratarán como eventos y se crearán en el backend una vez creados en esta pantalla.
+Este fragment consistirá en la planificación del regado de los distintos tipos de plantas que el propio usuario tenga en su inventario. Esta pantalla, estará formada por un calendario donde el usuario podrá marcar sus días para los distintos regados de plantas. Estas marcaciones en el calendario se tratarán como eventos y se crearán en el backend una vez creados en esta pantalla.
 
 Una vez el usuario seleccione un día en el calendario, se le aparecerá una ventana sobre el calendario que permitirá al usuario poner la hora del día, un texto y una de sus plantas guardadas en su inventario.
 
-Contará con el fragment en la parte inferior de la pantalla que fija el menú general de la aplicación.
 ## Camera
 
 Se nos abrirá la cámara del móvil y una vez el usuario saque una foto esta será mandada a la API que se ocupa de detectar el tipo de la planta. Es uno de los Fragments que pertenecen a la Main Activity.
 
 ## Social
-Esta actividad consistirá en una vista donde el usuario podrá ver una lista de las diferentes publicaciones tanto suyas como de otros usuarios en forma de lista. Esta lista constituirá un fragment. Dentro de esta lista se verá para cada item, el nombre del usuario que realiza la publicación, una imagen, número de likes, número de comentarios y los diferentes comentarios.
+Este fragment consistirá en una vista donde el usuario podrá ver una lista de las diferentes publicaciones tanto suyas como de otros usuarios en forma de lista. Dentro de esta lista se verá para cada item, el nombre del usuario que realiza la publicación, una imagen, número de likes, número de comentarios y los diferentes comentarios.
 
 Esta actividad, tendrá dos estados:
 - El primero, será vacío, sin ninguna publicación.
@@ -83,15 +76,12 @@ Esta vista tendrá dos botones en la parte superior:
 - El primero será un botón que dirigirá al usuario hacia la vista de "Search friends".
 - El segundo será un botón que dirigirá al usuario hacia la vista "Post".
 
-Contará con el fragment en la parte inferior de la pantalla que fija el menú general de la aplicación.
-
 ## Post
 Esta actividad, será donde se llevará acabo la creación de un nuevo post para luego visualizarlo en la vista anterior, "Social". 
 El usuario podrá asignar una imagen, un título, añadir una localización y música específicos.
 
 Por último, el usuario dispondrá de un botón "Publish" para llevar a cabo la publicación del nuevo post. Que además, redirijirá al usuario hacia la vista "Social".
 
-Finalmente, esta pantalla contará con un segundo fragment en la parte inferior de la pantalla que fija el menú general de la aplicación.
 ## Search Friends
 Esta vista permite al usuario realizar búsquedas sobre otros perfiles, con el fin de acceder a los datos públicos del otro usuario como seguirlos para poder recibir una actualización constante de sus publicaciones.
 En principio no es necesario que se trate de un fragmento pero durante el desarrollo podría surgir la necesidad de que sí lo fuese.
