@@ -39,34 +39,36 @@ Este fragment tendrá dos estados, vacío o con items dependiendo de las plantas
 
 
 ### Search plant
-Sus estados son la barra de búsqueda sola sin elementos encontrados o con elementos tras insertar texto en la barra de búsqueda y pulsar enter según los que se hayan encontrado se mostrarán más o menos cards pudiendo hacer scroll entre ellas. Permite al usuario visualizar las plantas que sean coincidentes con la entrada de texto que ha insertado.
+Sus estados son, la barra de búsqueda sola, sin elementos encontrados, o con elementos tras insertar texto en la barra de búsqueda y pulsar enter. Según los que se hayan encontrado se mostrarán más o menos cards, pudiendo hacer scroll entre ellas.
+
+Esta vista permitirá al usuario visualizar las plantas que sean coincidentes con la entrada de texto que se ha insertado.
 
 
 
 ### Plant Atributtes
-Puede ser invocada a través de la pantalla de buscar una planta o a través de inventory cuando se quiera modificar una planta en particular. Facilita la modificación de los atributos de la planta y cuenta con el fragment en la parte inferior de la pantalla que fija el menú general de la aplicación.
+Puede ser invocada a través de la pantalla de buscar una planta, o a través de inventory cuando se quiera modificar una planta en particular. Esta pantalla facilitará la modificación de los atributos de la planta.
 
 ### Map Picker
 
 Es invocado por la pantalla de plant attributes y hace uso de la API de Google Maps para fijar la localización de la planta. Su objetivo es fijar la localización de la planta. 
-La barra de búsqueda se encargará de buscar la localización que se le especifique y el botón de la brújula de fijar la localización del usuario.
+La barra de búsqueda se encargará de buscar la localización que se le especifique, y el botón de la brújula se encarará de fijar la localización del usuario.
 
 ## Calendar
 
-Este fragment consistirá en la planificación del regado de los distintos tipos de plantas que el propio usuario tenga en su inventario. Esta pantalla, estará formada por un calendario donde el usuario podrá marcar sus días para los distintos regados de plantas. Estas marcaciones en el calendario se tratarán como eventos y se crearán en el backend una vez creados en esta pantalla.
+Este fragment consistirá en la planificación del regado de los distintos tipos de plantas que el propio usuario tendrá en su inventario. Esta pantalla, estará formada por un calendario donde el usuario podrá marcar sus días para los distintos regados de plantas. Estas marcaciones en el calendario se tratarán como eventos y se crearán en el backend una vez creados en esta pantalla.
 
-Una vez el usuario seleccione un día en el calendario, se le aparecerá una ventana sobre el calendario que permitirá al usuario poner la hora del día, un texto y una de sus plantas guardadas en su inventario.
+Una vez el usuario seleccione un día en el calendario, se le aparecerá una ventana sobre el calendario que le permitirá poner la hora del día, un texto y una de sus plantas guardadas en su inventario.
 
 ## Camera
 
-Se nos abrirá la cámara del móvil y una vez el usuario saque una foto esta será mandada a la API que se ocupa de detectar el tipo de la planta. Es uno de los Fragments que pertenecen a la Main Activity.
+Se nos abrirá la cámara del móvil y una vez el usuario saque una foto, ésta será mandada a la API que se ocupa de detectar el tipo de la planta. Es uno de los Fragments que pertenecen a la Main Activity.
 
 ## Social
 Este fragment consistirá en una vista donde el usuario podrá ver una lista de las diferentes publicaciones tanto suyas como de otros usuarios en forma de lista. Dentro de esta lista se verá para cada item, el nombre del usuario que realiza la publicación, una imagen, número de likes, número de comentarios y los diferentes comentarios.
 
 Esta actividad, tendrá dos estados:
 - El primero, será vacío, sin ninguna publicación.
-- El segundo, estado la lista de publicaciones ya tiene elementos para que el usuario pueda visualizar.
+- El segundo será la lista de publicaciones que ya tiene elementos para que el usuario pueda visualizar.
 
 Esta vista tendrá dos botones en la parte superior:
 - El primero será un botón que dirigirá al usuario hacia la vista de "Search friends".
@@ -79,7 +81,7 @@ El usuario podrá asignar una imagen, un título, añadir una localización y m�
 Por último, el usuario dispondrá de un botón "Publish" para llevar a cabo la publicación del nuevo post. Que además, redirijirá al usuario hacia la vista "Social".
 
 ## Search Friends
-Esta vista permite al usuario realizar búsquedas sobre otros perfiles, con el fin de acceder a los datos públicos del otro usuario como seguirlos para poder recibir una actualización constante de sus publicaciones.
+Esta vista permite al usuario realizar búsquedas sobre otros perfiles, con el fin de acceder a los datos públicos de otro usuario y seguirlos para poder recibir una actualización constante de sus publicaciones.
 En principio no es necesario que se trate de un fragmento pero durante el desarrollo podría surgir la necesidad de que sí lo fuese.
 
 ## Profile
