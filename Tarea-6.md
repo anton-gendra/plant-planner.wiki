@@ -60,6 +60,8 @@ Una vez el usuario seleccione un día en el calendario, se le aparecerá una ven
 Contará con el fragment en la parte inferior de la pantalla que fija el menú general de la aplicación.
 ## Camera
 
+Se nos abrirá la cámara del móvil y una vez el usuario saque una foto esta será mandada a la API que se ocupa de detectar el tipo de la planta. Es uno de los Fragments que pertenecen a la Main Activity.
+
 ## Social
 Esta actividad consistirá en una vista donde el usuario podrá ver una lista de las diferentes publicaciones tanto suyas como de otros usuarios en forma de lista. Esta lista constituirá un fragment. Dentro de esta lista se verá para cada item, el nombre del usuario que realiza la publicación, una imagen, número de likes, número de comentarios y los diferentes comentarios.
 
