@@ -69,6 +69,10 @@ Se nos abrirá la cámara del móvil y una vez el usuario saque una foto esta se
 ## Social
 Esta actividad consistirá en una vista donde el usuario podrá ver una lista de las diferentes publicaciones tanto suyas como de otros usuarios en forma de lista. Esta lista constituirá un fragment. Dentro de esta lista se verá para cada item, el nombre del usuario que realiza la publicación, una imagen, número de likes, número de comentarios y los diferentes comentarios.
 
+Esta actividad, tendrá dos estados:
+- El primero, será vacío, sin ninguna publicación.
+- El segundo, estado la lista de publicaciones ya tiene elementos para que el usuario pueda visualizar.
+
 Esta vista tendrá dos botones en la parte superior:
 - El primero será un botón que dirigirá al usuario hacia la vista de "Search friends".
 - El segundo será un botón que dirigirá al usuario hacia la vista "Post".
