@@ -22,3 +22,25 @@ A continuación se muestra un vídeo que permite ver todo el flujo del programa 
 https://marvelapp.com/prototype/6ab9ehg
 
 ## Fragments
+
+## Login:
+
+## Register:
+
+## Empty Inventory:
+
+## Search Plants:
+
+## Calendar:
+
+## Social:
+
+## Search Friends:
+
+## Add Post:
+
+## Profile:
+
+
+
+
