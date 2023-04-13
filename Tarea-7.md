@@ -27,7 +27,7 @@ https://marvelapp.com/prototype/6ab9ehg
 ![login](https://user-images.githubusercontent.com/76788065/231889838-9a9611ce-5850-40fc-9212-b0a0e7a11e43.png)
 
 ### Register:
-![Uploading register.png…]()
+![register](https://user-images.githubusercontent.com/76788065/231890154-53b0f7de-3e97-47b5-b9d5-48b28f4c7f99.png)
 
 ### Empty Inventory:
 ![empyInventory](https://user-images.githubusercontent.com/76788065/231889912-de7226e1-4c5e-4e46-b3f2-38ff9ff5de4f.png)
