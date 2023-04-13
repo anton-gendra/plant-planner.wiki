@@ -25,21 +25,25 @@ https://marvelapp.com/prototype/6ab9ehg
 
 ### Login:
 
-## Register:
+### Register:
 
-## Empty Inventory:
+### Empty Inventory:
 
-## Search Plants:
+### Search Plants:
 
-## Calendar:
+### Calendar:
 
-## Social:
+### Social:
 
-## Search Friends:
+### Search Friends:
 
-## Add Post:
+### Add Post:
 
-## Profile:
+### Add Location Post:
+
+### Add Music Post:
+
+### Profile:
 
 
 
