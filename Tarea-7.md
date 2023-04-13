@@ -21,6 +21,21 @@ A continuación se muestra un vídeo que permite ver todo el flujo del programa 
 
 https://marvelapp.com/prototype/6ab9ehg
 
+## Cambios realizados en actividades para pasar a fragments
+
+Para realizar estos cambios se han procedido a eliminar las siguientes actividades. A partir de las cuales, se han creado sus correspondientes fragments:
+- Calendar
+- Camera
+- Empty Inventory
+- Profile
+- Search Plant
+- Search Friends
+- Social
+
+Las actividades tales como: "Post", "MapPicker" o "Settings", no se ha visto necesarios crear sus correspondientes fragments. Y se ha optado por seguir usando sus actividades. Esto no quiere decir que según futuras decisiones de implementación o de diseño, no se vayan a convertir a fragments por mayor compatibilidad o nuevas características y funcionalidades
+
+
+
 ## Fragments
 
 ### Login:
