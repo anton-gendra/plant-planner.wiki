@@ -47,6 +47,12 @@ Las actividades tales como: "Post", "MapPicker" o "Settings", no se ha visto nec
 ### Empty Inventory:
 ![empyInventory](https://user-images.githubusercontent.com/76788065/231889912-de7226e1-4c5e-4e46-b3f2-38ff9ff5de4f.png)
 
+### Inventory:
+![inventory](https://user-images.githubusercontent.com/76788065/231894759-2fd4bf80-954b-458b-ae1c-a58e807691b9.png)
+
+### Plant Attributes:
+![plantAttributes](https://user-images.githubusercontent.com/76788065/231894766-52ee38d5-354f-440b-b548-9af14485a0c2.png)
+
 ### Search Plants:
 ![searchPlant](https://user-images.githubusercontent.com/76788065/231889924-522f86b1-95f9-4aaa-80d1-06f3f3e9a0ea.png)
 
