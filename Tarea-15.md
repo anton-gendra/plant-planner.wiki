@@ -10,7 +10,7 @@ Nuestra App requiere almacenar cierta información de diverso tipo. A continuaci
 
 * Inicio de sesión: Shared Preferences. Una vez el usuario inicia sesión en la App, si la cierra y la vuelve a abrir es necesario que la sesión persista. Para ello, guardaremos **X**.
 
-* Inventario: X. En el inventario deberemos guardar las plantas del usuario, con todos sus datos asociados (imagen, riegos, etc.). Se ha elegido el tipo de almacenamiento X por que...
+* Inventario: Shared Preferences. En el inventario deberemos guardar las plantas del usuario, con todos sus datos asociados (imagen, riegos, etc.). Se ha elegido el tipo de almacenamiento Shared Preferences ya que podemos guardar 
 
 * Temas de la App: Shared Preferences. La App nos permite cambiar entre distintos temas, que podemos encontrar en la pantalla de _Settings_. Se ha eleigo el tipo de almacenamiento Shared Preferences debido a...
 
