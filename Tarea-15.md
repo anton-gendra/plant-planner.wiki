@@ -4,6 +4,8 @@
 
 La tarea 14, que se entrega junto a esta, tiene su propia entrada en la Wiki.
 
+Se ha añadido al backend propio un endpoint para poder hacer login y obtener un token para identificar al usuario que acceda al backend en cada momento.
+
 ## Almacenamiento
 
 Nuestra App requiere almacenar cierta información de diverso tipo. A continuación se listarán estos elementos y el modo de almacenamiento elegido, además de su debida justifiación.
