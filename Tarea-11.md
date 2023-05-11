@@ -48,3 +48,17 @@ Siguiendo este sistema hemos creados dos temas diferentes:
      - Color secundario: #009688
 
 ![segundoTema](https://github.com/anton-gendra/plant-planner/assets/76788065/b6026d99-861e-48c3-8bd1-436e7429838d)
+
+Este herramienta que nos proporciona material, nos permite crear diferentes temas de color diseñados para ser armoniosos, garantizar texto accesible y distinguir elementos y superficies de la interfaz de usuario entre sí.
+
+### Principios
+Jerárquico:
+
+Legible:
+
+Espresivo:
+
+
+
+
+
