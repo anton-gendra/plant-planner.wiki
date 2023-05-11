@@ -52,11 +52,15 @@ Siguiendo este sistema hemos creados dos temas diferentes:
 Este herramienta que nos proporciona material, nos permite crear diferentes temas de color diseñados para ser armoniosos, garantizar texto accesible y distinguir elementos y superficies de la interfaz de usuario entre sí.
 
 ### Principios
+
 Jerárquico:
+  - El color indica qué elementos son interactivos, cómo se relacionan con otros elementos y su nivel de prominencia. Los elementos importantes deben destacarse más.
 
 Legible:
+  - El texto y los elementos importantes, como los íconos, deben cumplir con los estándares de legibilidad cuando aparecen en fondos de colores.
 
 Espresivo:
+  - Muestrar los colores de la marca en momentos memorables que refuercen el estilo de nuestra aplicación.
 
 
 
