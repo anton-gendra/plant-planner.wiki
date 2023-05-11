@@ -29,3 +29,16 @@ Por último, se ha detectado un problema de usabilidad en la App. Cuando se util
 
 ▪ ¿Cómo se va a aplicar Material Design a la app?
 
+A continuación, redactaremos un texto indicando como se aplicará Material Design a nuestra aplicación.
+Este tipo de diseño se enfoca en los aspectos visuales, creado por Google para entender la interacción entre una persona y un dispositivo.
+
+En primer lugar, elaboraremos unas paletas de colores para nuestros temas de aplicación, creados previamente sin seguir ninguna normativa oficial.
+- Para eso procedimos a navegar sobre la web oficial de material.io y ver como sería la estrategia de este diseño. Hemos seguido el sistema de colores de Material Design, para crear dos nuevos temas y aplicar color a nuestra interfaz de usuario de manera significativa.
+- Material.io nos proporciona un sistema, para seleccionar un color primario y otro secundario para representar nuestra aplicación.
+
+Siguiendo este sistema hemos creados dos temas diferentes:
+  - El primer tema sería el siguiente:
+     - Color primario: #388E3C
+     - Color secundario: #8BC34A
+
+
