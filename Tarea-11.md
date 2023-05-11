@@ -27,10 +27,10 @@ Por último, se ha detectado un problema de usabilidad en la App. Cuando se util
 
 ## Material Design
 
-▪ ¿Cómo se va a aplicar Material Design a la app?
-
 A continuación, redactaremos un texto indicando como se aplicará Material Design a nuestra aplicación.
 Este tipo de diseño se enfoca en los aspectos visuales, creado por Google para entender la interacción entre una persona y un dispositivo.
+
+### Paleta de colores
 
 En primer lugar, elaboraremos unas paletas de colores para nuestros temas de aplicación, creados previamente sin seguir ninguna normativa oficial.
 - Para eso procedimos a navegar sobre la web oficial de material.io y ver como sería la estrategia de este diseño. Hemos seguido el sistema de colores de Material Design, para crear dos nuevos temas y aplicar color a nuestra interfaz de usuario de manera significativa.
@@ -76,4 +76,11 @@ En siguientes iteraciones, se procederá a analizar las propiedades de material 
  - Componentes de selección
  - Tipos y campos de texto
 
+### Floating Action Button
+
+Un Floating Action Button (FAB) es un componente visual de la interfaz de usuario en Material Design, que se utiliza para realizar una acción principal en una pantalla determinada. Este botón flota en la parte inferior derecha o izquierda de la pantalla y está diseñado para llamar la atención del usuario, gracias a su tamaño y ubicación. En cuanto a la pantalla de inventario, el FAB se utilizará para agregar nuevos elementos al mismo, y podemos ver su diseño en la siguiente imagen.
+
+![image](https://github.com/anton-gendra/plant-planner/assets/78569753/6551c9b8-61f0-4baa-9230-09f88037667c)
+
+Agregar un FAB en la pantalla de inventario no solo mejora la usabilidad, sino que también ofrece una experiencia más coherente para el usuario. Al utilizar este componente visual de Material Design, se asegura que el usuario pueda acceder fácilmente a la función de agregar nuevos elementos, sin tener que buscarla en la interfaz. Esto ayuda a hacer que la pantalla sea más intuitiva y fácil de usar, ya que el usuario puede centrarse en agregar nuevos elementos sin distracciones.
 
