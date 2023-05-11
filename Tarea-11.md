@@ -38,7 +38,13 @@ En primer lugar, elaboraremos unas paletas de colores para nuestros temas de apl
 
 Siguiendo este sistema hemos creados dos temas diferentes:
   - El primer tema sería el siguiente:
-     - Color primario: #388E3C
+     - Color primario: #4CAF50
      - Color secundario: #8BC34A
 
+![primerTema](https://github.com/anton-gendra/plant-planner/assets/76788065/ec42371e-06a2-4722-92d5-7674675e6105)
 
+  - El segundo tema sería el siguiente:
+     - Color primario: #00BCD4
+     - Color secundario: #009688
+
+![segundoTema](https://github.com/anton-gendra/plant-planner/assets/76788065/b6026d99-861e-48c3-8bd1-436e7429838d)
