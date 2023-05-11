@@ -62,7 +62,28 @@ Legible:
 Expresivo:
   - Mostrar los colores de la marca en momentos memorables que refuercen el estilo de nuestra aplicación.
 
-### Componentes
+### Botones
+
+Los botones de nuestra aplicación cumples los principios de Material Design para los mismos, siendo algunos:
+
+* No tener muchos botones agrupados sin márgenes.
+* El texto tiene márgenes correctos con los bordes del botón.
+* El texto se muestra en una sola línea.
+* No hay botones con más de un icono, y este está alineado con el texto de haberlo.
+
+En las pantallas mostradas en el apartado de Usabilidad podemos verificar que esto se cumple, además de en el resto de la aplicación.
+
+### Floating Action Button
+
+Un Floating Action Button (FAB) es un componente visual de la interfaz de usuario en Material Design, que se utiliza para realizar una acción principal en una pantalla determinada. Este botón flota en la parte inferior derecha o izquierda de la pantalla y está diseñado para llamar la atención del usuario, gracias a su tamaño y ubicación. En cuanto a la pantalla de inventario, el FAB se utilizará para agregar nuevos elementos al mismo, y podemos ver su diseño en la siguiente imagen.
+
+<p align="center">
+  <img src="https://github.com/anton-gendra/plant-planner/assets/78569753/6551c9b8-61f0-4baa-9230-09f88037667c">
+</p>
+
+Agregar un FAB en la pantalla de inventario no solo mejora la usabilidad, sino que también ofrece una experiencia más coherente para el usuario. Al utilizar este componente visual de Material Design, se asegura que el usuario pueda acceder fácilmente a la función de agregar nuevos elementos, sin tener que buscarla en la interfaz. Esto ayuda a hacer que la pantalla sea más intuitiva y fácil de usar, ya que el usuario puede centrarse en agregar nuevos elementos sin distracciones.
+
+### Resto de componentes
 
 En lo referente a los diferentes componentes que lleva y podrá llevar nuestra aplicación, se han seguido diferentes reglas de usabilidad, explicado en el apartado anterior.
 
@@ -70,19 +91,8 @@ En siguientes iteraciones, se procederá a analizar las propiedades de material 
  - Iconos
  - Animaciones 
     - Como las animaciones de transicciones entre ventanas
- - Diferentes estilos y paletas de colores
  - Tipografía
- - Formato y calidad de los botones
-   - Un componente que tenemos mucha intención de añadir a nuestra aplicación, sería un: Floating Action Buttons
  - Componentes de navegación
  - Componentes de selección
  - Tipos y campos de texto
-
-### Floating Action Button
-
-Un Floating Action Button (FAB) es un componente visual de la interfaz de usuario en Material Design, que se utiliza para realizar una acción principal en una pantalla determinada. Este botón flota en la parte inferior derecha o izquierda de la pantalla y está diseñado para llamar la atención del usuario, gracias a su tamaño y ubicación. En cuanto a la pantalla de inventario, el FAB se utilizará para agregar nuevos elementos al mismo, y podemos ver su diseño en la siguiente imagen.
-
-![image](https://github.com/anton-gendra/plant-planner/assets/78569753/6551c9b8-61f0-4baa-9230-09f88037667c)
-
-Agregar un FAB en la pantalla de inventario no solo mejora la usabilidad, sino que también ofrece una experiencia más coherente para el usuario. Al utilizar este componente visual de Material Design, se asegura que el usuario pueda acceder fácilmente a la función de agregar nuevos elementos, sin tener que buscarla en la interfaz. Esto ayuda a hacer que la pantalla sea más intuitiva y fácil de usar, ya que el usuario puede centrarse en agregar nuevos elementos sin distracciones.
 
