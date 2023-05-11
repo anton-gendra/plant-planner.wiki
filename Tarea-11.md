@@ -59,10 +59,18 @@ Jerárquico:
 Legible:
   - El texto y los elementos importantes, como los íconos, deben cumplir con los estándares de legibilidad cuando aparecen en fondos de colores.
 
-Espresivo:
-  - Muestrar los colores de la marca en momentos memorables que refuercen el estilo de nuestra aplicación.
+Expresivo:
+  - Mostrar los colores de la marca en momentos memorables que refuercen el estilo de nuestra aplicación.
 
+En lo referente a los diferentes componentes que lleva y podrá llevar nuestra aplicación, se han seguido diferentes reglas de usabilidad, explicado en el apartado anterior.
 
-
+En siguientes iteraciones, se procederá a analizar las propiedades de material design para dar más valor a la interfaz de nuestra aplicación, así como añadir o mejorar diferentes elementos, como pueden ser:
+ - Iconos
+ - Animaciones 
+    - Como las animaciones de transicciones entre ventanas
+ - Diferentes estilos y paletas de colores
+ - Tipografía
+ - Formato y calidad de los botones
+   - Un componente que tenemos mucha intención de añadir a nuestra aplicación, sería un: Floating Action Buttons
 
 
