@@ -26,3 +26,6 @@ Por último, se ha detectado un problema de usabilidad en la App. Cuando se util
 </p>
 
 ## Material Design
+
+▪ ¿Cómo se va a aplicar Material Design a la app?
+
