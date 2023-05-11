@@ -62,6 +62,8 @@ Legible:
 Expresivo:
   - Mostrar los colores de la marca en momentos memorables que refuercen el estilo de nuestra aplicación.
 
+### Componentes
+
 En lo referente a los diferentes componentes que lleva y podrá llevar nuestra aplicación, se han seguido diferentes reglas de usabilidad, explicado en el apartado anterior.
 
 En siguientes iteraciones, se procederá a analizar las propiedades de material design para dar más valor a la interfaz de nuestra aplicación, así como añadir o mejorar diferentes elementos, como pueden ser:
