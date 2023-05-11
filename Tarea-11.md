@@ -72,5 +72,8 @@ En siguientes iteraciones, se procederá a analizar las propiedades de material 
  - Tipografía
  - Formato y calidad de los botones
    - Un componente que tenemos mucha intención de añadir a nuestra aplicación, sería un: Floating Action Buttons
+ - Componentes de navegación
+ - Componentes de selección
+ - Tipos y campos de texto
 
 
