@@ -1,6 +1,6 @@
 # Tarea 11: Usabilidad y UX
 
-## Usabilidad
+## Usabilidad 
 
 En la actualidad, se estima que casi el 50% de la población utiliza el teléfono con una sola mano, la derecha. El resto suelen utilizar ambas manos, bien a la vez en pantalla o bien una para sostener y otra para utilizar la pantalla. En la siguiente imagen vemos estas posibilidades, marcando e verde las zonas de la pantalla a las que se accede con mayor facilidad en cada caso.
 
@@ -14,9 +14,15 @@ A continuación se muestra la pantalla de nuestra aplicación una vez pasamos el
 
 Centrándonos en la pantalla mostrada, el texto y botones de la misma se han colocado de forma centrada, de tal forma que están en una zona accesible para todos los usuarios sin importar su forma de utilizar el teléfono. Esta idea se ha seguido en el resto de pantallas, centrando siempre que sea posible las funcionalidades principales.
 
-Por último, se van a mencionar detalles visibles en esta pantalla que ayudar en la UX de la aplicación:
+Adicionalmente, se van a mencionar detalles visibles en esta pantalla que ayudar en la UX de la aplicación:
 * En la barra inferior se utilizan objetos reales para definir que hacer los botones de navegación, sin dejar de incluir un texto que los identifique. Además, al ser una barra similar a las utilizadas en las apps más populares se espera que el usuario ya esté familiarizado con ella.
 * Los textos son simples y explicativos, con un tamaño correcto.
 * En la pantalla de Inventario, al estar vacío, mostramos solo lo que se necesita: formas de añadir plantas al mismo.
+
+Por último, se ha detectado un problema de usabilidad en la App. Cuando se utiliza la opción de cámara para detectar una planta, esta manda la imagen a la API de PlantNet, siendo un proceso que lleva tiempo (4-5 segundos, pudiendo ser más según la conexión). Hasta ahora la pantalla se quedaba tal y como estaba, de tal forma que si tarda el usuario podría pensar que no ha pulsado bien o que la aplicación se ha quedado colgada. Para solucionar esto, se ha añadido una barra de progreso circular para dar _feedback_ al usuario, como vemos en la imagen siguiente.
+
+<p align="center">
+  <img src="https://github.com/anton-gendra/plant-planner/assets/78569753/1913ec38-43b0-45b3-8e48-956fc0ea821c">
+</p>
 
 ## Material Design
