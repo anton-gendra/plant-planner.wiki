@@ -37,7 +37,6 @@ Para realizar estos cambios se han procedido a eliminar las siguientes actividad
 - Camera
 - Empty Inventory
 - Profile
-- Search Plant
 - Search Friends
 - Social
 
