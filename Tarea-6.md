@@ -97,7 +97,7 @@ Por último, el usuario dispondrá de un botón "Publish" para llevar a cabo la 
 Pantalla de configuración. Por ahora se ha planteado la opción de cambiar de paleta de colores. No obstante, en el futuro podrá contener otros elementos que se vayan considerando adecuados.
 Esta pantalla en su completo será implementada como un fragment dado que es una vista que se deriva de un menú que usa fragments para cambiar la vista a renderizar.
 
-##EULA
+## EULA
 
 La EulaActivity se inicializará la primera vez que el usuario descargue e inicie la aplicación. Una vez que el usuario acepte el EULA una vez no se le volverá a mostrar a no ser que desinstale y vuelva a instalar la app. Es un funcionamiento similar a la aceptación del uso de cookies en páginas web, pero en este caso el usuario deberá aceptar el EULA de forma obligada, si no, no se le permitirá el uso de la aplicación. 
 
