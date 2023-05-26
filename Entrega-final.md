@@ -10,6 +10,8 @@ Debido al gran número de funcionalidades que fueron originalmente planteadas, n
 
 Algunas entradas de la Wiki referidas a entregas pasadas se han tenido que modificar en base al estado final de la aplicación. A continuación, se listarán estás entradas, y se explicará en qué han cambiado.
 
+* Tarea 4: En este caso no ha cambiado nada en la entrada de la Wiki, lo que si ha cambiado es nuestra aplicación, con colores nuevos, interfaces nuevas y las que encontramos en esta tarea totalmente reformadas. Entendemos que esta entrada de la Wiki debe permanecer igual, para ver la evolución de la App.
+
 * Tarea 7: Se ha añadido un apartado para la ToolBar de la aplicación.
 
 ## Aspectos extra 
