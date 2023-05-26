@@ -55,10 +55,25 @@ A continuación, se expondrán las diferentes funcionalidades que tendrá nuestr
   - En nuestro caso necesitaremos la ubicación más precisa posible, por lo que agregaremos los dos permisos a nuestro manifest.
 ![manifest2](https://github.com/anton-gendra/plant-planner/assets/76788065/bf541450-1f71-484b-a126-9126cbba42c0)
 
+### Solicitar los permisos de tiempo de ejecución
+A continuación, gestionaremos los permisos en tiempo de ejecución.
+- En primer lugar, crearemos un método para saber si el permiso esta aceptado: 
+![permiso1](https://github.com/anton-gendra/plant-planner/assets/76788065/6601342f-9f44-42d3-91c1-fdc60ab363cd)
+
+- El siguiente paso será crear una función para comprobar que ese permiso este activado
+  - En el caso de que esté activado, activaremos la ubicación en tiempo real en el mapa.
+  - En el caso de que no esté activado, pediremos al usuario que lo acepte.
+![location2](https://github.com/anton-gendra/plant-planner/assets/76788065/af9fb0cc-77f7-40cb-9468-6e2ae2085db2)
+
+ - En el caso de que los permisos no estén aceptados, se llamará a la siguiente función:
+   - En la que comprobaremos:
+    - Si ya se pidieron los permisos pero el usuario los ha rechazado, y sacaremos un mensaje para que los active el usuario mismo.
+    - Sino, se los pediremos al usuario para que los acepte.
+![permiso3](https://github.com/anton-gendra/plant-planner/assets/76788065/32c61dfd-3d55-4489-802b-fb0515e61d3f)
 
 
 
-
+ 
 
 
 
