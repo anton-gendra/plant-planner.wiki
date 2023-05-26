@@ -11,12 +11,9 @@ También se hará uso de `onResume` en todas las actividades para lograr configu
 Esta será la actividad principal del programa, con el objetivo de facilitar el inicio de sesión del usuario. Desde aquí podemos rellenar dos campos de texto, Usuario y Contraseña, y pulsar en los siguientes botones:
 
 * Iniciar sesión: pulsando este botón se comprobarán las credenciales de inicio de sesión, se mandarán al back-end y de ser correctas se pasará a la actividad del Inventario, en caso contrario se mostrará el mensaje de error correspondiente.
+En nuevas versiones, al loggearse el usuario se guardarán sus credenciales y el token recibido del servidor en sharedPreferences, con el fin de evitar al usuario la tarea repetitiva de loggearse cada vez que entre en la aplicación. En nuevas veces que se lance la aplicación, se mirará si tenemos guardadas estas credenciales, y, en caso afirmativo, se hará la llamada al login del backend automáticamente y se procederá a navegar a la siguiente pantalla. En caso de querer entrar con otro usuario, o querer volver a loggearse manualmente por cualquier motivo, se deberá acceder a la configuración y pulsar el botón para cerrar sesión.
 
 * Registrarse: nos llevará a la actividad de **Register**
-
-* Iniciar sesión con Google: nos permitiría iniciar sesión con nuestra cuenta de Google.
-
-* Iniciar sesión con Twitter: nos permitiría iniciar sesión con nuestra cuenta de Twitter.
 
 En caso de que la sesión ya se encuentre iniciada, esta actividad dará paso automáticamente a la de Inventario, de forma que el usuario no se percate.
 
@@ -94,7 +91,7 @@ Por último, el usuario dispondrá de un botón "Publish" para llevar a cabo la 
 
 
 ## Settings
-Pantalla de configuración. Por ahora se ha planteado la opción de cambiar de paleta de colores. No obstante, en el futuro podrá contener otros elementos que se vayan considerando adecuados.
+Pantalla de configuración. Por ahora se ha planteado la opción de cambiar de paleta de colores. Servirá también para permitir al usuario desloggearse y que la aplicación no entre con sus credenciales guardadas automáticamente.
 Esta pantalla en su completo será implementada como un fragment dado que es una vista que se deriva de un menú que usa fragments para cambiar la vista a renderizar.
 
 ## EULA
