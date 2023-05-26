@@ -1,6 +1,14 @@
 # Entrega final
 
-Este apartado de la Wiki viene a presentar aspectos adicionales sobre como ha quedado la aplicación al final de las prácticas.
+Este apartado de la Wiki viene a presentar los últimos aspectos de la App, que son los **elementos multimedia**, la **sensórica**, el **Producto Mínimo Viable** y el **Modelo de negocio**. Además, se van a añadir aspectos adicionales sobre como ha quedado la aplicación al final de las prácticas, con sus **funcionalidades implementadas**, las **entradas de la wiki actualizadas** para esta última entrega y diversos **aspectos extra**.
+
+De elementos multimedia no trabajamos con nada más que con imágenes, y de sensórica tampoco hacemos nada. 
+
+## Lean Canvas
+
+Para el modelo de negocio, a continuación incluimos un Lean Canvas que muestra el potencial de la aplicación.
+
+![lean_canvas](https://github.com/anton-gendra/plant-planner/assets/78569753/b54bc139-36fb-4297-b217-176e0c4ffe28)
 
 ## Funcionalidades implementadas
 
