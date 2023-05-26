@@ -49,6 +49,10 @@ A continuación, se expondrán las diferentes funcionalidades que tendrá nuestr
 - En este apartado se comentarán los diferentes permisos que tendrá que aceptar el usuario para poder usar la geolocalización en nuestra aplicación.
 
 
+## Notas
+- Por defecto, hemos creado un marker en el mapa de geolocalización llamado "Marker in UDC", para que cada vez que el usuario acceda a la función de geolocalización se le lleva a la ubicación del campus de Elviña de la UDC.
+
+- Además, está habilitada la ubicación en tiempo real, para que así le sea más fácil al usuario gestionar su localización y partir de ese punto para seleccionar una nueva localización para su post.
 
 ## Capturas
 
