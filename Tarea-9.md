@@ -95,7 +95,19 @@ Ahora ejecutaremos la aplicación, donde en primer lugar se nos pedirá los perm
 
 - Además, está habilitada la ubicación en tiempo real, para que así le sea más fácil al usuario gestionar su localización y partir de ese punto para seleccionar una nueva localización para su post.
 
-## Capturas
+## Flujo
+
+El usuario accederá primeramente a laventa de social, que tendrá la posibilidad de estar vacía si ningún usuario se ha registrado en nuestra aplicación y ha creado algún post nuevo.
+- En la ventana de social, habrá un botón para añadir nuevos posts en la esquina inferior derecha.
+- Al pulsar ese botón, el usuario accederá a la ventana de "Post", para crear una nueva publicación:
+  - El usuario tendrá que poner un título para la publicación y una localización.
+   - Opcionalmente, el usuario podrá añadir una foto a dicha publicación.
+  - Al seleccionar el botón de "Location" se llevara al usuario al mapa para que pueda seleccionar una ubicación.
+  - Una vez seleccionada la ubicación, se volverá a la ventana de post y se podrá publicar dicho post.
+  - En la misma venta del post con la localización ya seleccionada, se podrá observar la dirección de las coordenadas marcadas en el mapa.
+
+- Después de realizar la publicación, el usuario podrá ir a la ventana de social y ver una lista de post creados por diferentes usuarios.
+ - En esos post se verá, a parte de los datos comentados en anteriores tareas, la dirección de la localización, que el usuario habrá asignado a sus posts.
 
 
 
