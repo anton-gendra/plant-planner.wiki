@@ -1,5 +1,28 @@
 # Tarea 9
 
+## Configuración
+
+- En primer lugar, para poder acceder a la api de google maps, necesitaremos una api key. 
+  - Para esto iremos a console.cloud.google.com y crearemos un proyecto nuevo
+  - A continuación, buscaremos la api de google maps: Maps SDK for Android y la habilitaremos.
+  - Por últimos iremos a la sección de credenciales, y procederemos  crear una nueva api key.
+- Para terminar, añadiremos nuestra api key en nuestro proyecto
+  - En nuestra carpeta: main -> values, crearemos un archivo nuevo: google_maps_api.xml, donde guardaremos nuestra api key.
+  - Además, le añadiremos un par de propiedades para que no se modifique y no se pueda traducir. En definitiva, que nuestra api key sea inmutable.
+![value](https://github.com/anton-gendra/plant-planner/assets/76788065/e838052b-08fa-4b51-9595-bb793f60de4f)
+
+- A continuación, añadiremos la librería de google maps a nuestro proyecto:
+  - Iremos a nuestro build-gradle y añadiremos un nueva dependencia:
+![gradle_libreria](https://github.com/anton-gendra/plant-planner/assets/76788065/95a8b237-8d15-4fda-acf2-cd54f23c51bd)
+
+
+- Por último, para tener configurado todo el google maps en nuestro proyecto:
+  - Iremos a nuestro AndroidManifest.xml, y añadiremos un metadata.
+  - Para llamar a la api del proyecto usando nuestra api key de geolocalización de android.
+![manifest](https://github.com/anton-gendra/plant-planner/assets/76788065/6729e0c7-b247-4c08-abe4-e6dd6d17a5a1)
+
+
+
 ## Funcionalidades de geolocalización
 
 A continuación, se expondrán las diferentes funcionalidades que tendrá nuestra geolocalización.
