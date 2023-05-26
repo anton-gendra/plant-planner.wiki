@@ -10,9 +10,13 @@ Debido al gran número de funcionalidades que fueron originalmente planteadas, n
 
 Algunas entradas de la Wiki referidas a entregas pasadas se han tenido que modificar en base al estado final de la aplicación. A continuación, se listarán estás entradas, y se explicará en qué han cambiado.
 
-* Tarea 4: En este caso no ha cambiado nada en la entrada de la Wiki, lo que si ha cambiado es nuestra aplicación, con colores nuevos, interfaces nuevas y las que encontramos en esta tarea totalmente reformadas. Entendemos que esta entrada de la Wiki debe permanecer igual, para ver la evolución de la App.
+* Tarea 4: En este caso no ha cambiado nada en la entrada de la Wiki, lo que si ha cambiado es nuestra aplicación, con colores nuevos, interfaces nuevas y las que encontramos en esta tarea totalmente reformadas. Entendemos que esta entrada de la Wiki debe permanecer igual, para ver la evolución de la App. Lo mismo ocurre con los Mock Ups.
+
+* Tarea 6: Ha sufrido la actualización más grande de cara a esta entrega final, y explica el funcionamiento de todas las actividades, fragments y sus relaciones en la versión final de la aplicación.
 
 * Tarea 7: Se ha añadido un apartado para la ToolBar de la aplicación.
+
+* Tarea 9: Pablo, todo tuyo
 
 ## Aspectos extra 
 
