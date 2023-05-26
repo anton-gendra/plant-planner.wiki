@@ -89,9 +89,6 @@ El usuario podrá asignar una imagen, un título, y añadir una localización.
 
 Por último, el usuario dispondrá de un botón "Publish" para llevar a cabo la publicación del nuevo post. Que además, redirijirá al usuario hacia la vista "Social".
 
-## Search Friends
-Esta vista permite al usuario realizar búsquedas sobre otros perfiles, con el fin de acceder a los datos públicos de otro usuario y seguirlos para poder recibir una actualización constante de sus publicaciones.
-En principio no es necesario que se trate de un fragmento pero durante el desarrollo podría surgir la necesidad de que sí lo fuese.
 
 ## Settings
 Pantalla de configuración. Por ahora se ha planteado la opción de cambiar de paleta de colores. No obstante, en el futuro podrá contener otros elementos que se vayan considerando adecuados.
