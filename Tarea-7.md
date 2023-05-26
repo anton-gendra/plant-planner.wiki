@@ -30,9 +30,13 @@ A continuación se muestra un vídeo que permite ver todo el flujo del programa 
 
 https://marvelapp.com/prototype/6ab9ehg
 
-<span style="color:green;font-weight:700;font-size:20px">
-    markdown color font styles
-</span>
+```diff
+- text in red
++ text in green
+! text in orange
+# text in gray
+@@ text in purple (and bold)@@
+```
 
 <p><span style="color: red;font-weight:bold">La siguiente sección se realizó en su momento para completar la tarea semanal pero la versión final relativa a activities y fragments se encuentra en la Tarea 6.</span></p>
 
