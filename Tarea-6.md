@@ -55,9 +55,8 @@ Esta actividad, tendrá dos estados:
 - El primero, será vacío, sin ninguna publicación.
 - El segundo será la lista de publicaciones que ya tiene elementos para que el usuario pueda visualizar.
 
-Esta vista tendrá dos botones en la parte superior:
-- El primero será un botón que dirigirá al usuario hacia la vista de "Search friends" (Este apartado no ha sido implementado por falta de tiempo)
-- El segundo será un botón que dirigirá al usuario hacia la vista "Post".
+Esta vista tendrá un botón en la parte superior derecha de la pantalla:
+- Este botón será el que dirigirá al usuario hacia la vista "Post".
 
 ### Profile
 Típica vista de perfil de una aplicación. Permite visualizar los datos del usuario y cambiar algún elemento que resulte pertinente.
