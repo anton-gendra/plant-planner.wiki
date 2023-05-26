@@ -87,7 +87,7 @@ La barra de búsqueda se encargará de buscar la localización que se le especif
 Esta actividad, será donde se llevará acabo la creación de un nuevo post para luego visualizarlo en la vista anterior, "Social". 
 El usuario podrá asignar una imagen, un título, y añadir una localización.
 
-Por último, el usuario dispondrá de un botón "Publish" para llevar a cabo la publicación del nuevo post. Que además, redirijirá al usuario hacia la vista "Social".
+Por último, el usuario dispondrá de un botón "Publish" para llevar a cabo la publicación del nuevo post. Que además, redirijirá al usuario hacia pantalla de inicio.
 
 
 ## Settings
