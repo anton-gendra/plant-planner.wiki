@@ -14,7 +14,7 @@ Debido al gran número de funcionalidades que fueron originalmente planteadas, n
 * Social: implementado, permite subir Post y ver estos mismos. Además, se puede añadir la ubicación a estos a la hora de subirlos.
 * Perfil: implementado, permite consultar tus datos de usuario.
 * Settings: implementado, permite salir de la aplicación y seleccionar un tema entre distintas opciones para la aplicación.
-* SearchPlant: implementado, permite buscar la especie de la planta en una lista devuelta por la API de PlantNet, para que sean consistentes con las especies devueltas por camera y su detección de plantas. Se ha implementado también un API para obtener una miniatura de cada planta, pero por motivos de restricciones de las APIs de búsqueda de fotos a partir de texto que son de pago, por el momento no se han desarrollado en su totalidad al no tener presupuesto para ello.
+* SearchPlant: implementado, permite buscar la especie de la planta en una lista devuelta por la API de PlantNet, para que sean consistentes con las especies devueltas por camera y su detección de plantas. Se ha implementado también una API (Serpapi) para obtener una miniatura de cada planta, pero por motivos de restricciones de las APIs de búsqueda de fotos a partir de texto que son de pago, por el momento no se han desarrollado en su totalidad al no tener presupuesto para ello.
 
 ![](https://github.com/anton-gendra/plant-planner/blob/main/Capturas/SearchImages_API.png)
 
