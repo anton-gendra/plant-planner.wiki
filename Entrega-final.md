@@ -26,6 +26,8 @@ Debido al gran número de funcionalidades que fueron originalmente planteadas, n
 
 ![](https://github.com/anton-gendra/plant-planner/blob/main/Capturas/SearchImages_API.png)
 
+También se exploro la posibilidad de añadir una pequeña descripción de las especies de plantas, pero las APIs encontradas solo contaban con planes de pago o información muy limitada o poco concisa para añadir una descripción fácil y entendible para el usuario.
+
 * SearchFriends: por falta de tiempo no se ha podido implementar. No es necesario ya que se puede ver el funcionamiento de la parte social con los Posts propios. Para una versión final y comercial de la App se tendría que profundizar en esta parte de Red Social de la App, ya que con el tiempo que permite una asignatura cuatrimestral y el resto de funcionalidades propuestas para Plant Planner no ha sido posible.
 
 ## Actualizaciones de entradas anteriores de la Wiki
