@@ -30,6 +30,8 @@ A continuación se muestra un vídeo que permite ver todo el flujo del programa 
 
 https://marvelapp.com/prototype/6ab9ehg
 
+<span style="color:red">*La siguiente sección se realizó en su momento para completar la tarea semanal pero la versión final relativa a activities y fragments se encuentra en la Tarea 6.*</span>.
+
 ## Cambios realizados en actividades para pasar a fragments
 
 Para realizar estos cambios se han procedido a eliminar las siguientes actividades. A partir de las cuales, se han creado sus correspondientes fragments:
