@@ -6,6 +6,16 @@ Este apartado de la Wiki viene a presentar aspectos adicionales sobre como ha qu
 
 Debido al gran número de funcionalidades que fueron originalmente planteadas, no se han podido realizar todas, pero si las más importantes de la App y de forma robusta. Es decir, lo que está implementado funciona muy bien y está bien probado. A continuación, se listarán las distintas funcionalidades y su estado actual:
 
+* Login: implementado con el BackEnd de la aplicación
+* Register: implementado con el BackEnd de la aplicación
+* Inventory: implementado completamente, con gestión completa sobre nuestras plantas.
+* Calendar: ejemplo vacío, no se ha llegado a implementar al no ser crítico y por falta de tiempo debido al alcance de la asignatura.
+* Camara: implementado, se conecta con la API de PlantNet para reconocer la especie de la planta. 
+* Social: implementado, permite subir Post y ver estos mismos. Además, se puede añadir la ubicación a estos a la hora de subirlos.
+* Perfil: ?????
+* SearchPlant: implementado, permite buscar la especie de la planta en una lista devuelta por la API de PlantNet, para que sean consistentes con las especies devueltas por camera y su detección de plantas.
+* SearchFriends: por falta de tiempo no se ha podido implementar. No es necesario ya que se puede ver el funcionamiento de la parte social con los Posts propios. Para una versión final y comercial de la App se tendría que profundizar en esta parte de Red Social de la App, ya que con el tiempo que permite una asignatura cuatrimestral y el resto de funcionalidades propuestas para Plant Planner no ha sido posible.
+
 ## Actualizaciones de entradas anteriores de la Wiki
 
 Algunas entradas de la Wiki referidas a entregas pasadas se han tenido que modificar en base al estado final de la aplicación. A continuación, se listarán estás entradas, y se explicará en qué han cambiado.
