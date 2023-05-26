@@ -12,7 +12,8 @@ Debido al gran número de funcionalidades que fueron originalmente planteadas, n
 * Calendar: ejemplo vacío, no se ha llegado a implementar al no ser crítico y por falta de tiempo debido al alcance de la asignatura.
 * Camara: implementado, se conecta con la API de PlantNet para reconocer la especie de la planta. 
 * Social: implementado, permite subir Post y ver estos mismos. Además, se puede añadir la ubicación a estos a la hora de subirlos.
-* Perfil: ?????
+* Perfil: implementado, permite consultar tus datos de usuario.
+* Settings: implementado, permite salir de la aplicación y seleccionar un tema entre distintas opciones para la aplicación.
 * SearchPlant: implementado, permite buscar la especie de la planta en una lista devuelta por la API de PlantNet, para que sean consistentes con las especies devueltas por camera y su detección de plantas.
 * SearchFriends: por falta de tiempo no se ha podido implementar. No es necesario ya que se puede ver el funcionamiento de la parte social con los Posts propios. Para una versión final y comercial de la App se tendría que profundizar en esta parte de Red Social de la App, ya que con el tiempo que permite una asignatura cuatrimestral y el resto de funcionalidades propuestas para Plant Planner no ha sido posible.
 
@@ -31,6 +32,8 @@ Algunas entradas de la Wiki referidas a entregas pasadas se han tenido que modif
 ## Aspectos extra 
 
 ### BackEnd
+
+
 
 ### Internacionalización
 
