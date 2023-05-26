@@ -15,6 +15,7 @@ Debido al gran número de funcionalidades que fueron originalmente planteadas, n
 * Perfil: implementado, permite consultar tus datos de usuario.
 * Settings: implementado, permite salir de la aplicación y seleccionar un tema entre distintas opciones para la aplicación.
 * SearchPlant: implementado, permite buscar la especie de la planta en una lista devuelta por la API de PlantNet, para que sean consistentes con las especies devueltas por camera y su detección de plantas. Se ha implementado también un API para obtener una miniatura de cada planta, pero por motivos de restricciones de las APIs de búsqueda de fotos a partir de texto que son de pago, por el momento no se han desarrollado en su totalidad al no tener presupuesto para ello.
+
 ![](https://github.com/anton-gendra/plant-planner/blob/main/Capturas/SearchImages_API.png)
 
 * SearchFriends: por falta de tiempo no se ha podido implementar. No es necesario ya que se puede ver el funcionamiento de la parte social con los Posts propios. Para una versión final y comercial de la App se tendría que profundizar en esta parte de Red Social de la App, ya que con el tiempo que permite una asignatura cuatrimestral y el resto de funcionalidades propuestas para Plant Planner no ha sido posible.
