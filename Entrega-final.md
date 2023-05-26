@@ -30,7 +30,7 @@ Algunas entradas de la Wiki referidas a entregas pasadas se han tenido que modif
 
 * Tarea 7: Se ha añadido un apartado para la ToolBar de la aplicación.
 
-* Tarea 9: Esta tarea ha sido actualizada con las funcionalidades y permisos utilizados.
+* Tarea 9: Esta tarea ha sido actualizada con las funcionalidades, flujo y permisos utilizados.
 
 ## Aspectos extra 
 
