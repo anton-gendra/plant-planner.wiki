@@ -1,4 +1,13 @@
-# Mock up
+# Toolbar
+
+En esta tarea se nos pide añadir una Toolbar para las actividades en las que se necesite. En nuestro caso, todas las actividades tendrán una igual con el nombre de la ventana (Iniciar Sesión, etc.). Sin embargo, MainActivity, desde las que se utiliza los Fragments como Inventario o Calendario, contiene a mayores el típico ícono de ajustes, como vemos en la imagen de abajo.
+
+<p align="center">
+  <img src="https://github.com/anton-gendra/plant-planner/assets/78569753/c650f47b-d3fc-4cc7-b427-79e37f90d5dc" alt="Main Activity con Toolbar">
+</p>
+
+
+# Mock up para tablet
 
 Los Mock Ups se han realizado con la herramienta online **Marvel**. Esta nos permite diseñar las pantallas de forma sencilla y definir el flujo que hay entre ellas, pudiendo avanzar interactivamente entre pantallas.
 
