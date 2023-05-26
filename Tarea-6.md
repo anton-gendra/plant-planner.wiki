@@ -99,4 +99,8 @@ Esta pantalla en su completo será implementada como un fragment dado que es una
 
 ##EULA
 
-EulaActivity
+La EulaActivity se inicializará la primera vez que el usuario descargue e inicie la aplicación. Una vez que el usuario acepte el EULA una vez no se le volverá a mostrar a no ser que desinstale y vuelva a instalar la app. Es un funcionamiento similar a la aceptación del uso de cookies en páginas web, pero en este caso el usuario deberá aceptar el EULA de forma obligada, si no, no se le permitirá el uso de la aplicación. 
+
+Esta actividad hará uso de SharedPreferences para guardar si el usuario ha aceptado o no el EULA. Su funcionamiento es básico y será mostrar el contrato y dos botones de Aceptar o Rechazar. Si se pulsa rechazar se le mostrara al usuario un texto de que debe de aceptar el EULA para continuar y si se pulsa Aceptar dirigirá al usuario a la pantalla de Login. El EULA se obtendrá de un archivo HTML contenido en la carpeta raw del proyecto.
+
+Esta actividad esta ligada a LoginActivity ya que se iniciará al iniciar la LoginActivity con la función checkEula().
