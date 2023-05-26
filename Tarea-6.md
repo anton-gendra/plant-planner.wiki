@@ -32,7 +32,7 @@ Inicialmente un proyecto vacío incluye una Actividad inicial llamada **MainActi
 
 Esta pantalla dispone de una barra de navegación inferior (**BottomNavigationView**) donde encontraremos las 5 funcionalidades fundamentales de nuestra App (Inventario, Calendario, Cámara, Social y Perfil) y la pantalla sobrante será para el **Fragment** correspondiente a cada una de esas actividades. 
 
-En las siguientes secciones se detallarán las distintas actividades y fragments de la aplicación. 
+En las siguientes cinco subsecciones se detallarán los distintos fragments de de Main Activity. 
 
 ### Inventory
 
@@ -42,13 +42,11 @@ El método **onCreate** se va a ocupar de revisar si existen plantas o no en el 
 
 ### Calendar
 
-Este fragment consistirá en la planificación del regado de los distintos tipos de plantas que el propio usuario tendrá en su inventario. Esta pantalla, estará formada por un calendario donde el usuario podrá marcar sus días para los distintos regados de plantas. Estas marcaciones en el calendario se tratarán como eventos y se crearán en el backend una vez creados en esta pantalla.
-
-Una vez el usuario seleccione un día en el calendario, se le aparecerá una ventana sobre el calendario que le permitirá poner la hora del día, un texto y una de sus plantas guardadas en su inventario.
+Este fragment consistirá en la planificación del regado de los distintos tipos de plantas que el propio usuario tendrá en su inventario. Esta pantalla, estará formada por un calendario donde el usuario podrá marcar sus días para los distintos regados de plantas u otras tareas. Juste debajo aparecerá más información sobre el día seleccionado y sus tareas, o en caso de no haber nada un mensaje mostrando que el usuario tiene el día libre.
 
 ### Camera
 
-Se nos abrirá la cámara del móvil y una vez el usuario saque una foto, ésta será mandada a la API que se ocupa de detectar el tipo de la planta. Es uno de los Fragments que pertenecen a la Main Activity.
+Se nos abrirá la cámara del móvil y una vez el usuario saque una foto, esta será mandada a la API que se ocupa de detectar el tipo de la planta. Este proceso iniciará la actividad Plant Atributtes
 
 ### Social
 Este fragment consistirá en una vista donde el usuario podrá ver una lista de las diferentes publicaciones tanto suyas como de otros usuarios en forma de lista. Dentro de esta lista se verá para cada item, el nombre del usuario que realiza la publicación, una imagen, número de likes, número de comentarios y los diferentes comentarios.
@@ -61,12 +59,15 @@ Esta vista tendrá dos botones en la parte superior:
 - El primero será un botón que dirigirá al usuario hacia la vista de "Search friends".
 - El segundo será un botón que dirigirá al usuario hacia la vista "Post".
 
+### Profile
+Típica vista de perfil de una aplicación. Permite visualizar los datos del usuario y cambiar algún elemento que resulte pertinente.
+Se tratará de un fragmento dado que se accede a través de un menú que se ramifica en varias vistas que deben ser fragmentos. En este caso, esta pantalla es una de esas vistas.
+
 ## Search plant
 
 Sus estados son, la barra de búsqueda sola, sin elementos encontrados, o con elementos tras insertar texto en la barra de búsqueda y pulsar enter. Según los que se hayan encontrado se mostrarán más o menos cards, pudiendo hacer scroll entre ellas.
 
 Esta vista permitirá al usuario visualizar las plantas que sean coincidentes con la entrada de texto que se ha insertado.
-
 
 ## Plant Atributtes
 
@@ -91,10 +92,6 @@ Por último, el usuario dispondrá de un botón "Publish" para llevar a cabo la 
 ## Search Friends
 Esta vista permite al usuario realizar búsquedas sobre otros perfiles, con el fin de acceder a los datos públicos de otro usuario y seguirlos para poder recibir una actualización constante de sus publicaciones.
 En principio no es necesario que se trate de un fragmento pero durante el desarrollo podría surgir la necesidad de que sí lo fuese.
-
-## Profile
-Típica vista de perfil de una aplicación. Permite visualizar los datos del usuario y cambiar algún elemento que resulte pertinente.
-Se tratará de un fragmento dado que se accede a través de un menú que se ramifica en varias vistas que deben ser fragmentos. En este caso, esta pantalla es una de esas vistas.
 
 ## Settings
 Pantalla de configuración. Por ahora se ha planteado la opción de cambiar de paleta de colores. No obstante, en el futuro podrá contener otros elementos que se vayan considerando adecuados.
