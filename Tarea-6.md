@@ -49,7 +49,7 @@ Este fragment consistirá en la planificación del regado de los distintos tipos
 Se nos abrirá la cámara del móvil y una vez el usuario saque una foto, esta será mandada a la API que se ocupa de detectar el tipo de la planta. Este proceso iniciará la actividad Plant Atributtes
 
 ### Social
-Este fragment consistirá en una vista donde el usuario podrá ver una lista de las diferentes publicaciones tanto suyas como de otros usuarios en forma de lista. Dentro de esta lista se verá para cada item, el nombre del usuario que realiza la publicación, una imagen, número de likes, número de comentarios y los diferentes comentarios.
+Este fragment consistirá en una vista donde el usuario podrá ver una lista de las diferentes publicaciones tanto suyas como de otros usuarios en forma de lista. Dentro de esta lista se verá para cada item, el nombre del usuario que realiza la publicación, la imagen asociada a cada post ( en el caso de que tenga una ) y la localización asignada también a cada uno de los posts creados.
 
 Esta actividad, tendrá dos estados:
 - El primero, será vacío, sin ninguna publicación.
@@ -85,7 +85,7 @@ La barra de búsqueda se encargará de buscar la localización que se le especif
 
 ## Post
 Esta actividad, será donde se llevará acabo la creación de un nuevo post para luego visualizarlo en la vista anterior, "Social". 
-El usuario podrá asignar una imagen, un título, añadir una localización y música específicos.
+El usuario podrá asignar una imagen, un título, y añadir una localización.
 
 Por último, el usuario dispondrá de un botón "Publish" para llevar a cabo la publicación del nuevo post. Que además, redirijirá al usuario hacia la vista "Social".
 
