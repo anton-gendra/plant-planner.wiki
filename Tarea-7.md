@@ -29,10 +29,11 @@ A continuación se muestra un vídeo que permite ver todo el flujo del programa 
 **VÍDEO**
 
 https://marvelapp.com/prototype/6ab9ehg
-
+**
 ```diff
-**- La siguiente sección se realizó en su momento para completar la tarea semanal pero la versión final relativa a activities y fragments se encuentra en la Tarea 6. **
+- La siguiente sección se realizó en su momento para completar la tarea semanal pero la versión final relativa a activities y fragments se encuentra en la Tarea 6.
 ```
+**
 
 ## Cambios realizados en actividades para pasar a fragments
 
