@@ -48,6 +48,19 @@ A continuación, se expondrán las diferentes funcionalidades que tendrá nuestr
 
 - En este apartado se comentarán los diferentes permisos que tendrá que aceptar el usuario para poder usar la geolocalización en nuestra aplicación.
 
+- En primer lugar para que el usuario pueda acceder a su ubicación, primero deberemos solicitar los permisos correspondientes. Para ellos agregaremos los permisos de ubicación de Android pertinentes.
+  - Android ofrece dos permisos de ubicación: ACCESS_COARSE_LOCATION y ACCESS_FINE_LOCATION.
+   - COARSE_LOCATION: Permitir que la API nos muestre la ubicación aproximada del dispositivo. Nos proporcionará una estimación de la ubicación del dispotivio.
+   - FINE_LOCATION: Permitir que la API determina la ubicación de forma más precisa.
+  - En nuestro caso necesitaremos la ubicación más precisa posible, por lo que agregaremos los dos permisos a nuestro manifest.
+![manifest2](https://github.com/anton-gendra/plant-planner/assets/76788065/bf541450-1f71-484b-a126-9126cbba42c0)
+
+
+
+
+
+
+
 
 ## Notas
 - Por defecto, hemos creado un marker en el mapa de geolocalización llamado "Marker in UDC", para que cada vez que el usuario acceda a la función de geolocalización se le lleva a la ubicación del campus de Elviña de la UDC.
