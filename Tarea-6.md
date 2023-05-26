@@ -6,8 +6,7 @@ En principio en este proyecto no se contempla que se vaya a necesitar liberar re
 También se hará uso de `onResume` en todas las actividades para lograr configurar el tema de colores seleccionado por el usuario. En caso de que un usuario presione el volver atrás y el tema haya cambiado, la actividad deberá ser creada de nuevo.
 
 
-
-### Login
+## Login
 
 Esta será la actividad principal del programa, con el objetivo de facilitar el inicio de sesión del usuario. Desde aquí podemos rellenar dos campos de texto, Usuario y Contraseña, y pulsar en los siguientes botones:
 
@@ -21,7 +20,7 @@ Esta será la actividad principal del programa, con el objetivo de facilitar el 
 
 En caso de que la sesión ya se encuentre iniciada, esta actividad dará paso automáticamente a la de Inventario, de forma que el usuario no se percate.
 
-### Register
+## Register
 
 Dispondrá de diversas entradas de texto para añadir los datos del usuario. Un botón de "Registrarse" se ocupará de enviar esta información al back-end, y de ser correcta creará la cuenta o en caso contraría mostrará un mensaje de error. En caso de terminar con el registro se volverá a la pantalla de Inicio de sesión.
 
@@ -35,36 +34,23 @@ Esta pantalla dispone de una barra de navegación inferior (**BottomNavigationVi
 
 En las siguientes secciones se detallarán las distintas actividades y fragments de la aplicación. 
 
-## Inventory
+### Inventory
+
 Este fragment tendrá dos estados, vacío o con items dependiendo de las plantas que haya añadido el usuario a la aplicación. Facilitará la visualización de sus plantas al propio usuario, y si dicho usuario no tiene plantas, le dará la opción de añadirlas o navegar a otros elementos de la aplicación.
 
+El método **onCreate** se va a ocupar de revisar si existen plantas o no en el inventario, de tal forma que esta comprobación se haga antes de reenderizar la interfaz de este Fragment. Si no existen, se cambiará el Fragmente de Inventory por otro llamado **EmptyInventory**, el cual mostrará opciones para añadir plantas al inventario. En caso de que existan plantas, continuará con su ejecución normal llegando a la función **onCreateView**, donde ya se renderizará la interdaz.
 
-### Search plant
-Sus estados son, la barra de búsqueda sola, sin elementos encontrados, o con elementos tras insertar texto en la barra de búsqueda y pulsar enter. Según los que se hayan encontrado se mostrarán más o menos cards, pudiendo hacer scroll entre ellas.
-
-Esta vista permitirá al usuario visualizar las plantas que sean coincidentes con la entrada de texto que se ha insertado.
-
-
-
-### Plant Atributtes
-Puede ser invocada a través de la pantalla de buscar una planta, o a través de inventory cuando se quiera modificar una planta en particular. Esta pantalla facilitará la modificación de los atributos de la planta.
-
-### Map Picker
-
-Es invocado por la pantalla de plant attributes y hace uso de la API de Google Maps para fijar la localización de la planta. Su objetivo es fijar la localización de la planta. 
-La barra de búsqueda se encargará de buscar la localización que se le especifique, y el botón de la brújula se encarará de fijar la localización del usuario.
-
-## Calendar
+### Calendar
 
 Este fragment consistirá en la planificación del regado de los distintos tipos de plantas que el propio usuario tendrá en su inventario. Esta pantalla, estará formada por un calendario donde el usuario podrá marcar sus días para los distintos regados de plantas. Estas marcaciones en el calendario se tratarán como eventos y se crearán en el backend una vez creados en esta pantalla.
 
 Una vez el usuario seleccione un día en el calendario, se le aparecerá una ventana sobre el calendario que le permitirá poner la hora del día, un texto y una de sus plantas guardadas en su inventario.
 
-## Camera
+### Camera
 
 Se nos abrirá la cámara del móvil y una vez el usuario saque una foto, ésta será mandada a la API que se ocupa de detectar el tipo de la planta. Es uno de los Fragments que pertenecen a la Main Activity.
 
-## Social
+### Social
 Este fragment consistirá en una vista donde el usuario podrá ver una lista de las diferentes publicaciones tanto suyas como de otros usuarios en forma de lista. Dentro de esta lista se verá para cada item, el nombre del usuario que realiza la publicación, una imagen, número de likes, número de comentarios y los diferentes comentarios.
 
 Esta actividad, tendrá dos estados:
@@ -74,6 +60,27 @@ Esta actividad, tendrá dos estados:
 Esta vista tendrá dos botones en la parte superior:
 - El primero será un botón que dirigirá al usuario hacia la vista de "Search friends".
 - El segundo será un botón que dirigirá al usuario hacia la vista "Post".
+
+## Search plant
+
+Sus estados son, la barra de búsqueda sola, sin elementos encontrados, o con elementos tras insertar texto en la barra de búsqueda y pulsar enter. Según los que se hayan encontrado se mostrarán más o menos cards, pudiendo hacer scroll entre ellas.
+
+Esta vista permitirá al usuario visualizar las plantas que sean coincidentes con la entrada de texto que se ha insertado.
+
+
+
+## Plant Atributtes
+
+Esta actividad se puede invocar desde el Fragment de **Inventory**, bien sea a la hora de añadir una planta nueva o para modificar una ya existente. Según el modo en el que se abra, podrá recibir ciertos cambios de interfaz.
+
+![image](https://github.com/anton-gendra/plant-planner/assets/78569753/54c18526-c9ed-47cd-9300-d208b93b136f)
+
+
+## Map Picker
+
+Es invocado por la pantalla de plant attributes y hace uso de la API de Google Maps para fijar la localización de la planta. Su objetivo es fijar la localización de la planta. 
+La barra de búsqueda se encargará de buscar la localización que se le especifique, y el botón de la brújula se encarará de fijar la localización del usuario.
+
 
 ## Post
 Esta actividad, será donde se llevará acabo la creación de un nuevo post para luego visualizarlo en la vista anterior, "Social". 
