@@ -22,6 +22,10 @@ A continuación, se expondrán las diferentes funcionalidades que tendrá nuestr
 
 ## Permisos
 
+- En este apartado se comentarán los diferentes permisos que tendrá que aceptar el usuario para poder usar la geolocalización en nuestra aplicación.
+
+
+
 ## Capturas
 
 
