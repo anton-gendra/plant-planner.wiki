@@ -56,7 +56,7 @@ Esta actividad, tendrá dos estados:
 - El segundo será la lista de publicaciones que ya tiene elementos para que el usuario pueda visualizar.
 
 Esta vista tendrá dos botones en la parte superior:
-- El primero será un botón que dirigirá al usuario hacia la vista de "Search friends".
+- El primero será un botón que dirigirá al usuario hacia la vista de "Search friends" (Este apartado no ha sido implementado por falta de tiempo)
 - El segundo será un botón que dirigirá al usuario hacia la vista "Post".
 
 ### Profile
