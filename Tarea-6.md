@@ -68,13 +68,13 @@ Sus estados son, la barra de búsqueda sola, sin elementos encontrados, o con el
 Esta vista permitirá al usuario visualizar las plantas que sean coincidentes con la entrada de texto que se ha insertado.
 
 
-
 ## Plant Atributtes
 
 Esta actividad se puede invocar desde el Fragment de **Inventory**, bien sea a la hora de añadir una planta nueva o para modificar una ya existente. Según el modo en el que se abra, podrá recibir ciertos cambios de interfaz.
 
-![image](https://github.com/anton-gendra/plant-planner/assets/78569753/54c18526-c9ed-47cd-9300-d208b93b136f)
-
+Añadir planta |  Modificar planta
+:-------------------------:|:-------------------------:
+![image](https://github.com/anton-gendra/plant-planner/assets/78569753/63b26ad7-7ce5-4ec9-a933-da0f197740cd) | ![image](https://github.com/anton-gendra/plant-planner/assets/78569753/6a0a5650-f6a1-4344-8da8-855608c6f3a1)
 
 ## Map Picker
 
