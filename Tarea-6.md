@@ -49,7 +49,7 @@ Este fragment consistirá en la planificación del regado de los distintos tipos
 Se nos abrirá la cámara del móvil y una vez el usuario saque una foto, esta será mandada a la API que se ocupa de detectar el tipo de la planta. Este proceso iniciará la actividad Plant Atributtes
 
 ### Social
-Este fragment consistirá en una vista donde el usuario podrá ver una lista de las diferentes publicaciones tanto suyas como de otros usuarios en forma de lista. Dentro de esta lista se verá para cada item, el nombre del usuario que realiza la publicación, la imagen asociada a cada post ( en el caso de que tenga una ), el título de la publicación y la localización asignada también a cada uno de los posts creados.
+Este fragment consistirá en una vista donde el usuario podrá ver una lista de las diferentes publicaciones tanto suyas como de otros usuarios en forma de lista. Dentro de esta lista se verá para cada item, el nombre del usuario que realiza la publicación, la imagen asociada a cada post ( en el caso de que tenga una ) y la localización asignada también a cada uno de los posts creados.
 
 Esta actividad, tendrá dos estados:
 - El primero, será vacío, sin ninguna publicación.
@@ -68,7 +68,9 @@ Sus estados son, la barra de búsqueda sola, sin elementos encontrados, o con el
 
 Esta vista permitirá al usuario visualizar las plantas que sean coincidentes con la entrada de texto que se ha insertado. Mostrará las plantas que tengan una coincidencia con el texto insertado, sea el inicial del nombre de la planta a buscar o unos caracteres que formen parte del nombre de la planta. Esto permitirá ya que las plantas están formadas muchas veces por nombres compuestos que, por ejemplo, la Saxifraga Conifera y la Macaranja Conifera sean encontradas, sino al introducir conifera no las encontraría si solamente sabemos la segunda parte de su nombre. Esto permite una búsqueda más completa en el universo concreto de las plantas.
 
-La actividad search plant
+La activity SearchPlant generará una llamada GET a la API https://my-api.plantnet.org/v2/species para obtener un listado con todos los nombres posibles de plantas con las que cuenta la API y en consecuente nuestra aplicación. Mientras se hace la llamada se mantendrá una progressBar que indicará al usuario que se esta cargando el listado de plantas disponible para realizar la búsqueda. En el momento en el que se reciban los resultados de la petición se disipará la progressBar y se mostrará el fragment que contiene la actividad y que contendrá los cards views con las plantas encontradas, pero en un principio al no introducir ninguna planta se mostrará vacío. Cuando el usuario introduzca texto en la barra de búsqueda se actualizarán las plantas resultados a través de la función updateResults que tiene el fragment, esta función hará una llamada a la función filter del adaptador. Este adaptador ha sido creado e inicializado en el momento en el que se crea el fragment.
+
+La función filter es una función de Android que en nuestro caso adaptamos para que a través del texto introducido por el usuario compare si ese texto tiene coincidencias con los nombres de plantas obtenidos al iniciarse la actividad padre con la llamada al API de plantnet. Esta función va gestionando una lista que en un principio es vacía y devuelve la lista filtrada con las coincidencias. Una vez obtenida la lista filtrada se publicaran los resultados al usuario a través de la creación de search_items gestionada por el SearchViewHolder. Estos SearchItems tienen su propia clase data class conformada por el nombre de la planta y la url a la imagen de la planta, esta URL se formará en la función filter concatenando el nombre de la planta a la URL de la API de terceros correspondiente a la búsqueda de imágenes de Google: https://serpapi.com/search.json?q="+nombrePlanta
 
 ## Plant Atributtes
 
@@ -94,3 +96,7 @@ Por último, el usuario dispondrá de un botón "Publish" para llevar a cabo la 
 ## Settings
 Pantalla de configuración. Por ahora se ha planteado la opción de cambiar de paleta de colores. No obstante, en el futuro podrá contener otros elementos que se vayan considerando adecuados.
 Esta pantalla en su completo será implementada como un fragment dado que es una vista que se deriva de un menú que usa fragments para cambiar la vista a renderizar.
+
+##EULA
+
+EulaActivity
