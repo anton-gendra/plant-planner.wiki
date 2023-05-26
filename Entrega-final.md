@@ -33,7 +33,11 @@ Algunas entradas de la Wiki referidas a entregas pasadas se han tenido que modif
 
 ### BackEnd
 
+Se ha implementado un backend propio necesario para los datos de la aplicación que necesitan ser compartidos entre distintos usuarios.
+Esto se ha hecho mediante distintas tecnologías, para empezar, PostgreSQL es la tecnología encargada de la gestión de la base de datos mientras se usa el framework fastAPI con el lenguaje Python para implementar el comportamiento del servidor.
+La base de datos y el servidor en sí están alojados en diferentes contenedores Docker con el fin de aislarlos mejor y permitir mayor flexibilidad y seguridad. Los detalles de cómo arrancar el servidor se especificarán en el Readme.
 
+Un aspecto importante del servidor es que la autenticación se ha implementado con un workaround simple, con el fin de hacer mucho más sencilla esa parte y desarrollarla rápido para poder implementar el mayor número de funcionalidades a tiempo posibles. Los tokens generados se guardan en RAM y al reiniciar el servidor se pierden estos datos. Además, por simplicidad, se prescindió de hacer estos tokens expirables.
 
 ### Internacionalización
 
