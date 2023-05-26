@@ -66,7 +66,9 @@ Se tratará de un fragmento dado que se accede a través de un menú que se rami
 
 Sus estados son, la barra de búsqueda sola, sin elementos encontrados, o con elementos tras insertar texto en la barra de búsqueda y pulsar enter. Según los que se hayan encontrado se mostrarán más o menos cards, pudiendo hacer scroll entre ellas.
 
-Esta vista permitirá al usuario visualizar las plantas que sean coincidentes con la entrada de texto que se ha insertado.
+Esta vista permitirá al usuario visualizar las plantas que sean coincidentes con la entrada de texto que se ha insertado. Mostrará las plantas que tengan una coincidencia con el texto insertado, sea el inicial del nombre de la planta a buscar o unos caracteres que formen parte del nombre de la planta. Esto permitirá ya que las plantas están formadas muchas veces por nombres compuestos que, por ejemplo, la Saxifraga Conifera y la Macaranja Conifera sean encontradas, sino al introducir conifera no las encontraría si solamente sabemos la segunda parte de su nombre. Esto permite una búsqueda más completa en el universo concreto de las plantas.
+
+La actividad search plant
 
 ## Plant Atributtes
 
