@@ -60,7 +60,7 @@ A continuación, gestionaremos los permisos en tiempo de ejecución.
 - En primer lugar, crearemos un método para saber si el permiso esta aceptado: 
 ![permiso1](https://github.com/anton-gendra/plant-planner/assets/76788065/6601342f-9f44-42d3-91c1-fdc60ab363cd)
 
-- El siguiente paso será crear una función para comprobar que ese permiso este activado
+El siguiente paso será crear una función para comprobar que ese permiso este activado
   - En el caso de que esté activado, activaremos la ubicación en tiempo real en el mapa.
   - En el caso de que no esté activado, pediremos al usuario que lo acepte.
 ![location2](https://github.com/anton-gendra/plant-planner/assets/76788065/af9fb0cc-77f7-40cb-9468-6e2ae2085db2)
@@ -71,9 +71,22 @@ A continuación, gestionaremos los permisos en tiempo de ejecución.
     - Sino, se los pediremos al usuario para que los acepte.
 ![permiso3](https://github.com/anton-gendra/plant-planner/assets/76788065/32c61dfd-3d55-4489-802b-fb0515e61d3f)
 
-
+A continuación, se implementó un método para que nos avise si al pedirle los permisos al usuario, éste los ha aceptado.
+- Este método se llamará automáticamente cuando el usuario acepte o rechace los permisos.
+  - Si el usuario acepta los permisos, se le habilitará la localización.
+  - Si el usuario rechaza los permisos, le mostraremos un "toast" avisándole de que si quiere usar la geolocalización tendrá que ir a los ajustes y aceptar los permisos.
+![permiso4](https://github.com/anton-gendra/plant-planner/assets/76788065/c3aa772b-f92a-4696-a1ec-0d50b1faae6e)
 
  
+Por último, para se creará otro método para que si el usuario sale de la aplicación, va a ajustes y desactiva los permisos a mano, pone la app en background, cambia de aplicación, etc. Nuestra aplicación no falle.
+- En este método comprobaremos que el mapa esté cargado y que los permisos siguen activos.
+- En caso de que los permisos no estén activos, desactivamos la localización y le mostraremos un "toast" al usuario para que active los permisos.
+
+![permiso5](https://github.com/anton-gendra/plant-planner/assets/76788065/850e7c89-2e67-4bd9-910f-c7e609a1c0ff)
+
+Ahora ejecutaremos la aplicación, donde en primer lugar se nos pedirá los permisos y al aceptarlos, veremos como en nuestra mapa hay un botón extra en la esquina superior derecha, que será el que nos llevará a nuestra ubicación en tiempo real.
+![real1](https://github.com/anton-gendra/plant-planner/assets/76788065/7345e782-c3c4-47fb-a29c-76c16f216bc2)
+
 
 
 
