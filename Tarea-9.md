@@ -19,6 +19,7 @@
 - Por último, para tener configurado todo el google maps en nuestro proyecto:
   - Iremos a nuestro AndroidManifest.xml, y añadiremos un metadata.
   - Para llamar a la api del proyecto usando nuestra api key de geolocalización de android.
+
 ![manifest](https://github.com/anton-gendra/plant-planner/assets/76788065/6729e0c7-b247-4c08-abe4-e6dd6d17a5a1)
 
 
